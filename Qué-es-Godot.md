@@ -1,12 +1,16 @@
 **¿Qué es Godot ?**
 
-Godot Engine is an open-source, cross-platform game engine used to develop 2D and 3D games. 
+Godot Engine is an **open-source**, **cross-platfor**m game engine used to develop 2D and 3D games. 
 
-It was created by Juan Linietsky and Ariel Manzur in 2007 and released publicly under the MIT license in 2014. 
+It was created by Juan Linietsky and Ariel Manzur in 2007 and released publicly under the **MIT license** in 2014. 
 
-Unlike some proprietary engines, Godot is entirely free to use with no royalties or licensing fees. This makes it an attractive choice for indie developers, hobbyists, and studios alike.
+Unlike some proprietary engines, **Godot is entirely free to use with no royalties** or licensing fees. This makes it an attractive choice for indie developers, hobbyists, and studios alike.
+
 
 ¿Otras alternativas? Tabla comparativa de game engines -> [Mejores Game Engine en 2024](https://www.incredibuild.com/blog/top-gaming-engines-you-should-consider) 
+
+
+
 
 
 
