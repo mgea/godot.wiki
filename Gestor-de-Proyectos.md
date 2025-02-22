@@ -43,9 +43,6 @@ A la hora de crear proyecto, se debe elegir el tipo de render (tecnología de ac
 
 
 
-ddd
-
-
 
 ## Importar proyectos
 
