@@ -19,6 +19,7 @@
 - **Workspaces:** At the center-top, you can switch between working in the 2D, 3D, or Script workspaces. You start in 3D.
 - **Playtest Buttons:** These buttons let you launch and control your game when testing.
 - **Docks:** On both sides are a number of docks where you can view game items and set their properties.
+- **Bottom Panel** Contiene varias herramientas de apoyo al proyecto: output, debugger, audio, animation, shader editor...
 
 ![paneles](https://kidscancode.org/godot_recipes/3.x/img/g101_01_03.png?width=500)
 
@@ -72,6 +73,18 @@ The **Inspector** allows you to edit the properties of a selected node:
 
 
 <br>
+
+
+## Bottom Panel 
+
+** Output 
+
+Muestra los errores y las salidas directas a consola con la función para escribir mensaje ``print ("hola mundo)`` 
+
+![](https://docs.godotengine.org/en/latest/_images/overview_output.webp)
+
+** 
+
 
 
 ## Workspaces 
