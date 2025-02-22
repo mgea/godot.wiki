@@ -4,6 +4,8 @@
 - Vamos a usar la versión de Godot 4.3 (latest) que se encuentra disponible en la página principal de https://godotengine.org/ 
 > Esa versión "detecta" la plataforma que tenemos para descargar la más adecuada. Si tenemos dudas, se puede ir a https://godotengine.org/download/ y escoger la adecuada según Sistema Operativo (Windows 64, Windows 32, Apple, ..) 
 
+![](https://preview.redd.it/godot-4-3-is-here-v0-qpqaqibadtid1.png?width=1080&crop=smart&auto=webp&s=4273baa403f0b569310cf619e1ec6306a66ceecc)
+
 - La descarga es un único fichero en formato comprimido (ZIP). 
 - Hay que descomprimirlo en la carpeta donde queramos instalarlo y ya se puede usar (no necesita instalar nada más en Windows)
 
