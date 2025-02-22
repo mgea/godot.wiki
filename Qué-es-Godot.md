@@ -37,9 +37,9 @@ Unlike some proprietary engines, Godot is **entirely free to use with no royalti
 ## Alternativas y competidores
 
 ¿Otras alternativas? Tabla comparativa de game engines -> [Mejores Game Engine en 2024](https://www.incredibuild.com/blog/top-gaming-engines-you-should-consider) 
-* Unity 
-* Unreal Engine 
-* GameMaker 
+* [Unity](https://unity.com/es) 
+* [Unreal Engine](https://www.unrealengine.com/es-ES) 
+* [GameMaker](https://gamemaker.io/es) 
 
 
 
