@@ -58,7 +58,7 @@ El **Scene** Dock muestra los nodos de la escena actual en una estructura jer�
 
 ![../../_images/editor_intro_scene_dock.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_scene_dock.webp)
 
-### Inspector Dock 
+### Inspector Dock 
 
 The **Inspector** allows you to edit the properties of a selected node:
 
