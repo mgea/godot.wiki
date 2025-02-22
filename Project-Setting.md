@@ -2,14 +2,14 @@ En la Configuración del proyecto se incluyen las características más importan
 
 
 
-## Application Config
+## General
 
 Parámetros para configurar la aplicación final (cómo se debe visualizar)
 
 
-### Escena principal (application config)
+### Main Scene  
 
-Una de las escenas creadas tiene que ser la primera que se ejecute, se puede indicar aquí
+Una de las escenas creadas tiene que ser la escena principal con la que se inicia la aplicación, se puede indicar aquí
 
 ``General > Application > Run > Main Scene`` 
 
