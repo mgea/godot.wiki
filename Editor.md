@@ -8,8 +8,6 @@
 ![../../_images/editor_intro_editor_empty.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_editor_empty.webp)
 
 
-
-
 ## Paneles
 
 **Editor de Godot:** Contiene todo lo necesario para el desarrollo
@@ -23,52 +21,47 @@
 
 ![paneles](https://kidscancode.org/godot_recipes/3.x/img/g101_01_03.png?width=500)
 
-Los Docks más importantes son: 
 
-- **Scene:** En esta Jerarquía de componentes
+### Main menu Panel 
 
-
-- **FileSystem:** Carpeta con recursos
-- **Inspect:** Propiedades objeto actual
-    
-
-
-
-
-
-
-Ref: [kidscancode.org g101 start](https://kidscancode.org/godot_recipes/3.x/g101/start/101_02/index.html)
-
-
---
-
-By default, along the window's top edge, it features **main menu** on the left, **workspace** switching buttons in the center (active workspace is highlighted), and **playtest** buttons and the **Movie Maker Mode** toggle on the right:
+En la parte superior está el menu principal y los diferentes  **workspace** que conmutan la parte central y los botones para testing **playtest** y 
 
 ![../../_images/editor_intro_top_menus.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_top_menus.webp)
 
-Ref. https://docs.godotengine.org/es/4.x/getting_started/introduction/first_look_at_the_editor.html
 
+### Toolbar Panel 
 
 This toolbar changes based on the context and selected node. Here is the 2D toolbar:
 ![../../_images/editor_intro_toolbar_2d.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_toolbar_2d.webp)
 
 
-A los lados del viewport, se encuentran los **paneles empotrables**. En la parte inferior se encuentra el **panel inferior**.
+Los Docks más importantes son: 
 
-### Filesystem
+- **Scene:** En esta Jerarquía de componentes
 
-Let's look at the docks. The **FileSystem** dock lists your project files, including scripts, images, audio samples, and more:
+- **FileSystem:** Carpeta con recursos
+
+- **Inspect:** Propiedades objeto actual
+    
+
+
+### Filesystem Dock
+
+El **FileSystem** Dock muestra los ficheros del proyecto (scripts, images, audio samples, etc) que están en la carpeta del proyecto. 
 
 ![../../_images/editor_intro_filesystem_dock.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_filesystem_dock.webp)
 
 
+### Scene Dock 
 
-The **Scene** dock lists the active scene's nodes:
+El **Scene** Dock muestra los nodos de la escena actual en una estructura jerárquica. Para conocer filosofía de composicion de escenas hay que revisar los [[Conceptos básicos]] de Godot
 
 ![../../_images/editor_intro_scene_dock.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_scene_dock.webp)
 
+### Inspector Dock 
 
 The **Inspector** allows you to edit the properties of a selected node:
+
 ![../../_images/editor_intro_inspector_dock.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_inspector_dock.webp)
 
 
@@ -125,5 +118,7 @@ The Script workspace is a complete code editor with a debugger, rich auto-comple
 
 * [Kids can code 101](https://kidscancode.org/godot_recipes/3.x/g101/start/101_01/index.html)
 * Godot docs. https://docs.godotengine.org/en/3.1/getting_started/step_by_step/intro_to_the_editor_interface.html
+* Godot fist look.  https://docs.godotengine.org/es/4.x/getting_started/introduction/first_look_at_the_editor.html
+
 
 
