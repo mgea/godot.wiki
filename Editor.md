@@ -83,15 +83,20 @@ Muestra los errores y las salidas directas a consola con la función para escrib
 
 ![](https://docs.godotengine.org/en/latest/_images/overview_output.webp)
 
+
+### Debugger panel 
+
+### Audio panel 
+
 ### Animation panel 
 
 Panel para crear animaciones con línea de tiempo 
 
 ![](https://docs.godotengine.org/en/latest/_images/animation_animation_panel_overview.webp)
 
+### Shader Editor panel 
 
-
-## Workspaces 
+## Workspaces 
 
 La ventana central se alternan diferentes entornos de diseño (2D/3D) y de comportamiento (Scripts)
 
