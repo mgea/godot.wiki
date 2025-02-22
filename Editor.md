@@ -24,7 +24,7 @@
 
 ### Main menu Panel 
 
-En la parte superior está el menu principal y los diferentes  **workspace** que conmutan la parte central y los botones para testing **playtest** y 
+En la parte superior está el menu principal y los diferentes  **workspace** que conmutan la parte central y los botones para testing **playtest** 
 
 ![../../_images/editor_intro_top_menus.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_top_menus.webp)
 
@@ -52,7 +52,7 @@ El **FileSystem** Dock muestra los ficheros del proyecto (scripts, images, aud
 ![../../_images/editor_intro_filesystem_dock.webp](https://docs.godotengine.org/es/4.x/_images/editor_intro_filesystem_dock.webp)
 
 
-### Scene Dock 
+### Scene Dock 
 
 El **Scene** Dock muestra los nodos de la escena actual en una estructura jerárquica. Para conocer filosofía de composicion de escenas hay que revisar los [[Conceptos básicos]] de Godot
 
