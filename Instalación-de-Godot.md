@@ -12,11 +12,11 @@
 - Más adelante veremos que también hay que instalar [Export templates](https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_export_templates.tpz) para exportar los proyectos de Godot a otras plataformas (Web, Linux, Android...) 
 
 
-- A partir de aquí, debemos saber que cada proyecto se  almacena en una carpeta (vacía) para incluir todos los recursos necesarios. 
+- A partir de aquí, debemos saber que **cada proyecto se almacena en una carpeta** (vacía) para incluir todos los recursos necesarios. 
 
 
 
 
-### Recursos de apoyo
+## Referencias
 
 * Información mediante video: https://www.youtube.com/watch?v=82fLqbZzs_o
