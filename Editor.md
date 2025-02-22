@@ -77,13 +77,17 @@ The **Inspector** allows you to edit the properties of a selected node:
 
 ## Bottom Panel 
 
-** Output 
+### Output panel
 
 Muestra los errores y las salidas directas a consola con la función para escribir mensaje ``print ("hola mundo)`` 
 
 ![](https://docs.godotengine.org/en/latest/_images/overview_output.webp)
 
-** 
+### Animation panel 
+
+Panel para crear animaciones con línea de tiempo 
+
+![](https://docs.godotengine.org/en/latest/_images/animation_animation_panel_overview.webp)
 
 
 
