@@ -1,4 +1,10 @@
+## Notificaciones 
 
+
+
+
+
+## Overridable functions / Funciones virtuales
 
 Godot dispone de una funciones "virtuales" que inicialmente no hacen nada por defecto y se pueden redefinir. 
 
@@ -25,8 +31,22 @@ Solo existen para sobreescribirse por el diseñador. Inicialmente aparecen así
 
  
 ```
+# Called when the object is created / similar to _ready
 func _init():
     pass
+
+# Called every time the node enters the scene tree.
+func _enter_tree():
+	pass
+
+# Called when both the node and its children have entered the scene tree.
+func _ready():
+	pass
+
+# Called when the node is about to leave the scene tree, after all its
+# children received the _exit_tree() callback.
+func _exit_tree():
+	pass
 ```
 
 
