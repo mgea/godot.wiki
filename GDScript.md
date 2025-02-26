@@ -17,7 +17,7 @@ Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-
 
 <br>
 
-## GDScript:Sintaxis
+## Sintaxis
 
 https://docs.godotengine.org/es/3.5/tutorials/scripting/gdscript/gdscript_basics.html
 
@@ -63,7 +63,7 @@ func _ready():
 ```
 
 
-## GDScript:Variables
+## Variables
 
 
 
