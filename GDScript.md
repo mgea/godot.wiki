@@ -7,7 +7,7 @@ GDScript is easy to learn with a syntax similar to Python where the code is inde
 
 Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/
 
-* [[GDScript:Sintaxis]] 
+* GDScript Sintaxis 
 * [Godot 4 Comentarios en GDScript](https://godot.land/godot-gdscript-comentarios/)
 * [Godot 4 Variables en GDScript](https://godot.land/godot-gdscript-variables/)
 * [Godot 4 Tipos de datos en GDScript](https://godot.land/godot-gdscript-tipos-de-datos/)
@@ -16,6 +16,10 @@ Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-
 * [Godot 4 Operadores Aritméticos En GDScript](https://godot.land/godot-gdscript-operadores-aritmeticos/)
 * [Godot 4 Operadores De Comparación En GDScript](https://godot.land/godot-gdscript-operadores-de-comparacion/)
 
+
+
+
+### GDScript:Sintaxis
 
 
 https://godot.land/curso-de-gdscript-basico-para-godot/
