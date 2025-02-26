@@ -20,8 +20,38 @@ Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-
 
 ## GDScript:Sintaxis
 
+https://docs.godotengine.org/es/3.5/tutorials/scripting/gdscript/gdscript_basics.html
 
+La sintaxis del lenguaje GDScript es muy parecida a la de python. Aquí (https://ellibrodepython.com/sintaxis-python) se pueden ver algunas de las características principales 
 
+* Cada línea es una sentencia 
+
+```
+var a = 5
+var b = 3
+var c  = a + b
+print(c)
+```
+
+* Si empieza con # es un comentario 
+
+``# mi primer programa``
+
+* Los **bloques de código** se realizan con **indentación** (4 espacios).  
+
+```
+if (a>b): 
+   print (a)
+else:
+   print("es mayor b ", b)
+ 
+```
+
+* Las funciones se escriben con la palabra reservada **func**, con una lista de argumentos entre paréntesis y con la sintaxis de un bloque
+
+```
+func 
+```
 
 <br> 
 
