@@ -1,0 +1,15 @@
+Godot dispone de una funciones "virtuales" que inicialmente no hacen nada y se pueden redefinir. 
+
+
+
+Some of the most used virtual functions are:
+_ready(): Called when the node is added to the scene tree.
+_process(delta): Called every frame.
+_physics_process(delta): Called every physics frame. Physics runs at a fixed frame rate to ensure consistency in the simulation.
+_input(event): Called for every input event.
+_unhandled_input(event): Called for every input event not consumed by _input().
+_enter_tree(): Called when the node enters the scene tree, before _ready().
+
+
+
+
