@@ -47,12 +47,21 @@ else:
  
 ```
 
-* Las funciones se escriben con la palabra reservada **func**, con una lista de argumentos entre paréntesis y con la sintaxis de un bloque
+* Las **funciones** son bloques de código que realizan una tarea específica, y pueden ser llamadas o ejecutadas cuando se necesiten.
+se escriben con la palabra reservada **func**, con una lista de argumentos entre paréntesis y con la sintaxis de un bloque
 
 ```
-func 
+func hola():
+	print('hola mundo')	
 ```
 
+Hay funciones que se lanzan cuando empieza a usarse un objeto, y que tienen una sintaxis y nombre especial 
+
+```
+func _ready():
+    print(' comienza aquí')
+
+```
 <br> 
 
 ## Referencias:
