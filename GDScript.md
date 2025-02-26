@@ -18,10 +18,7 @@ Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-
 
 <br>
 
-## Aprender GDScript 
-
-
-### GDScript:Sintaxis
+## GDScript:Sintaxis
 
 
 
