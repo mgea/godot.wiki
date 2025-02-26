@@ -1,9 +1,14 @@
+
+
 Godot dispone de una funciones "virtuales" que inicialmente no hacen nada por defecto y se pueden redefinir. 
 
 Las más importantes son:
 
 
-* ``_ready():``     Called when the node is added to the scene tree.
+* ``_ready():``     Called when the node is added to the scene tree
+
+* ``_init():``     Called when the node is added to the scene tree
+
 
 * ``_process(delta):`` Called every frame.
 
@@ -25,3 +30,9 @@ func _init():
 ```
 
 
+
+
+##  Referencia
+
+* [Godot Notifications](https://docs.godotengine.org/en/stable/tutorials/best_practices/godot_notifications.html#godot-notifications)
+* [Virtual functions ](https://docs.godotengine.org/en/latest/tutorials/scripting/overridable_functions.html)
