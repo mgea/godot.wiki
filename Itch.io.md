@@ -14,6 +14,5 @@ Propiedades del juego subido a itch.io
 - Classification (What are you uploading?)
   > Games — A piece of software you can play
 
-Games — A piece of software you can play
 - Tipo de proyecto (Kind of project) 
   > Marcar como **HTML** — You have a ZIP or HTML file that will be played in the browser
