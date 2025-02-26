@@ -9,9 +9,7 @@ La exportación de proyectos desde Godot se debería hacer del siguiente modo:
 - renombrar el fichero .html a index.html 
 - comprimir a ZIP 
 
-### Propiedades del juego subido a itch.io
-
-
+### Propiedades 
 
 
 - Classification (What are you uploading?)
