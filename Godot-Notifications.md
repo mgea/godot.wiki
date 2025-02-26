@@ -15,7 +15,6 @@ Las más importantes son:
 
 * ``_init():``     Called when the node is added to the scene tree
 
-
 * ``_process(delta):`` Called every frame.
 
 * ``_physics_process(delta):`` Called every physics frame. Physics runs at a fixed frame rate to ensure consistency in the simulation.
