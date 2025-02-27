@@ -11,9 +11,14 @@ La exportación de proyectos desde Godot se debería hacer del siguiente modo:
 
 ### Propiedades 
 
+- Pricing
+  > Marcar como "No payment" (gratuito) 
 
 - Classification (What are you uploading?)
   > Games — A piece of software you can play
 
 - Tipo de proyecto (Kind of project) 
   > Marcar como **HTML** — You have a ZIP or HTML file that will be played in the browser
+
+- Visibility & access 
+  > Marcar como público para que todos puedan 
