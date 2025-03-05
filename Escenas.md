@@ -7,8 +7,22 @@ https://docs.godotengine.org/es/4.x/getting_started/step_by_step/nodes_and_scene
 ## Cambiar de escena manualmente 
 
 
+Usar la función: 
 
 ``get_tree.change_scene_to_file(res://)``
+
+
+
+Si lo vamos a hacer varias veces, se puede exportar la variable (de la siguiente escena) para editarla desde el editor
+
+``@export var escena_next:PackedScene``
+
+Se puede asocia a un botón 
+
+
+
+
+
 
 Ejemplo: https://www.youtube.com/watch?v=RMdf60IAxY0
 
