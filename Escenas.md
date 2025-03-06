@@ -13,11 +13,24 @@ Usar la función:
 
 
 
-Si lo vamos a hacer varias veces, se puede exportar la variable (de la siguiente escena) para editarla desde el editor
+Si lo vamos a hacer varias veces, se puede exportar la variable (de la siguiente escena) para editarla desde el editor como escena empaquetada 
 
 ``@export var escena_next:PackedScene``
 
-Se puede asocia a un botón 
+
+Una forma más sencilla es que sea un String que es el nombre completo de la escena:
+
+
+
+``@export var escena_next:String``
+
+
+El nombre de la escena se debe poner su ubicación (hay que copiar la ruta ), las rutas se escriben así: 
+
+ 
+``res://Bansky_robot.tscn``
+
+La señal que dispare el cambio de una escena a otra se puede asociar a un [[button]] con una señal, por ejemplo ``[>pressed``
 
 
 
