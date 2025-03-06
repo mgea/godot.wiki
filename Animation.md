@@ -13,7 +13,7 @@ Control de animación con el panel en el que se maneja con keyframes
 
 ![](https://docs.godotengine.org/en/latest/_images/animation_animation_panel_overview.webp) 
 
-
+https://www.youtube.com/watch?v=V9kshvtj6s0
 
 
 
