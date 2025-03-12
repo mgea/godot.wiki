@@ -27,20 +27,16 @@ A [texture](https://docs.godotengine.org/en/stable/classes/class_texture2d.html#
 
 ## Tipos de Fuentes 
 
-Dynamic fonts[](https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html#dynamic-fonts)
+* **Dynamic fonts** (https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html#dynamic-fonts)
 Godot supports the following dynamic font formats:
 
-TrueType Font or Collection (.ttf, .ttc)
+  * TrueType Font or Collection (.ttf, .ttc)
+  * OpenType Font or Collection (.otf, .otc)
+  * Web Open Font Format 1 (.woff)
 
-OpenType Font or Collection (.otf, .otc)
 
-Web Open Font Format 1 (.woff)
 
-Web Open Font Format 2 (.woff2, since Godot 3.5)
-
-While .woff and especially .woff2 tend to result in smaller file sizes, there is no universally "better" font format. In most situations, it's recommended to use the font format that was shipped on the font developer's website.
-
-Bitmap fonts[](https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html#bitmap-fonts)
+* **Bitmap fonts** (https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html#bitmap-fonts)
 Godot supports the BMFont (.fnt) bitmap font format. This is a format created by the [BMFont](https://www.angelcode.com/products/bmfont/) program. Many BMFont-compatible programs also exist, like [BMGlyph](https://www.bmglyph.com/) or web-based [fontcutter](https://github.com/fabienbk/fontcutter).
 
 https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_fonts.html
