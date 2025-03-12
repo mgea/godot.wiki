@@ -1,7 +1,15 @@
 ## 
 
 
-El texto se asocia al UI del proyecto 
+Hay dos tipos de nodos para texto: 
+
+* [Label](https://docs.godotengine.org/es/4.x/classes/class_label.html)
+  Hereda de:  ``Control < CanvasItem < Node < Object``
+  
+* [RichTextLabel](https://docs.godotengine.org/en/stable/classes/class_richtextlabel.html#richtextlabel) Hereda de  ``Control < CanvasItem < Node < Object ``
+
+
+El texto **se asocia al UI del proyecto**
 
 
 Ref: https://docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html
