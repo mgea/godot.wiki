@@ -29,6 +29,11 @@ Para ello, un consejo es sacar de la jerarquía los nodos que se van a animar (y
  ![](https://github.com/mgea/godot/blob/main/img/logo_animation.png)
 
 
+
+### Ejemplos
+
+* [BBAAteaser](https://github.com/mgea/godot/blob/main/bbaateaser) 
+
 ## 2D sprite animation 
 
 https://docs.godotengine.org/en/latest/tutorials/2d/2d_sprite_animation.html
