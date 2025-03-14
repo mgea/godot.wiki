@@ -13,10 +13,20 @@ Control de animación con el panel en el que se maneja con keyframes
 
 ![](https://docs.godotengine.org/en/latest/_images/animation_animation_panel_overview.webp) 
 
+
+En ``animationPlayer`` es un nodo 
+
 https://www.youtube.com/watch?v=V9kshvtj6s0
 
 
 
+### Animaciones anidadas con animationPlayer (tips)
+
+Cuando se usa animationPlayer con nodos en jerarquía, se guarda toda la animación con posiciones absolutas. Simplifica su manejo pero no permite reutilizarlas. 
+
+Para ello, un consejo es sacar de la jerarquía los nodos que se van a animar (y de este modo se hacen con posicionamiento relativo) 
+
+ ![](https://github.com/mgea/godot/blob/main/img/logo_animation.png)
 
 
 ## 2D sprite animation 
