@@ -28,6 +28,8 @@ Para ello, un consejo es sacar de la jerarquía los nodos que se van a animar (y
 
  ![](https://github.com/mgea/godot/blob/main/img/logo_animation.png)
 
+[más info](https://www.reddit.com/r/godot/comments/zlgy4o/how_can_i_make_the_position_in_the_animation/?rdt=57757)
+
 
 
 ### Ejemplos
