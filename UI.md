@@ -1,8 +1,9 @@
 
 UI (Interfaz de Usuario) / GUI (INterfaz gráfico de Usuario) 
 
-<br> 
-## Control Nodes
+<br>  
+
+##  Control Nodes
 
 Godot tiene nodos específicos de tipo ``Control``  que permiten construir el Interfaz de Usuario (UI) https://docs.godotengine.org/en/stable/classes/class_control.html#class-control
 
