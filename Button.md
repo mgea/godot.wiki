@@ -43,7 +43,7 @@ Todas las características de apariencia se pueden definir con un [[Theme]] con 
 ![](https://docs.godotengine.org/en/stable/_images/new_theme.webp)
 
 Se puede re-definir todas las propiedades de apariencia del botón, tales como: 
-- color de texto y fondo en estados ``normal``, ``disabled``, ``focus``, ``hover```
+- color de texto y fondo en estados ``normal``, ``disabled``, ``focus``, ``hover``
 - font y tamaño de letra
 
 
