@@ -32,7 +32,7 @@ Funciones disponibles para control de animación (https://docs.godotengine.org/e
 pause()
 play()
 stop()
---
+```
 
 
 [stop](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html#class-animationplayer-method-stop)(keep_state: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) = false)
