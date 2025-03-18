@@ -30,36 +30,24 @@ Los nodos se pueden clasificar en dos tipos:
 
 https://docs.godotengine.org/en/stable/tutorials/ui/gui_skinning.html
 
-GUI skinning (or theming), which allows you to customize the look of every control in your user interface, including your custom controls.
 
-The skinning system is driven by the [Theme](https://docs.godotengine.org/en/stable/classes/class_theme.html#class-theme) resource. Every Godot project has an inherent default theme that contains the settings used by the built-in control nodes.
+GUI skinning (or theming), es el método de personalizar la apariencia de los controles. Esas características se almacenan en un recurso [Theme](https://docs.godotengine.org/en/stable/classes/class_theme.html#class-theme) resource. Un proyecto Godot tiene un tema por defecto que se puede personalizar.
 
-### Themes
+Se puede crear un nuevo tema (new theme) o sobreescribir algunas propiedades del existente (Override)
 
-Items que se pueden definir en un tema:
+* Editor de tema 
 
-* **Color**  
-> A [color](https://docs.godotengine.org/en/stable/classes/class_color.html#class-color) value, which is often used for fonts and backgrounds. Colors can also be used for modulation of controls and icons.
+![](https://docs.godotengine.org/en/stable/_images/theme_editor.webp)
 
-* **Constant**. 
-> An integer value, which can be used either for numeric properties of controls (such as the item separation in a [BoxContainer](https://docs.godotengine.org/en/stable/classes/class_boxcontainer.html#class-boxcontainer)), or for boolean flags (such as the drawing of relationship lines in a [Tree](https://docs.godotengine.org/en/stable/classes/class_tree.html#class-tree)).
+Algunas de las propiedades más habituales son: 
 
-* **Font** 
-> A [font](https://docs.godotengine.org/en/stable/classes/class_font.html#class-font) resource, which is used by controls that display text. Fonts contain most text rendering settings, except for its size and color. On top of that, alignment and text direction are controlled by individual controls.
+* Color  
+* Font
+* Font size
 
-Font size
 
-An integer value, which is used alongside a font to determine the size at which the text should be displayed.
+Se pueden guardar en un fichero con extensión ``.tres`` y aplicarlo a otros componentes. 
 
-Icon
-
-A [texture](https://docs.godotengine.org/en/stable/classes/class_texture2d.html#class-texture2d) resource, which is normally used to display an icon (on a [Button](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button), for example).
-
-StyleBox
-
-A [StyleBox](https://docs.godotengine.org/en/stable/classes/class_stylebox.html#class-stylebox) resource, a collection of configuration options which define the way a UI panel should be displayed. This is not limited to the [Panel](https://docs.godotengine.org/en/stable/classes/class_panel.html#class-panel) control, as styleboxes are used by many controls for their backgrounds and overlays.
-
-Different controls will apply StyleBoxes in a different manner. Most notably, focus styleboxes are drawn as an overlay to other styleboxes (such as normal or pressed) to allow the base stylebox to remain visible. This means the focus stylebox should be designed as an outline or translucent box, so that its background can remain visible.
 
 
 ----
@@ -67,3 +55,5 @@ Referencias:
 
 
 Ref: https://docs.godotengine.org/en/stable/tutorials/ui/index.html
+
+
