@@ -37,7 +37,7 @@ func _on_pressed() -> void:
 
 ### Apariencia (themes)
 
-Todas las características de apariencia se pueden definir con un [[Theme]] en el apartado Propiedades:control
+Todas las características de apariencia se pueden definir con un [[Theme]] con el ``Inspector > Control > Themes``
 
 
 ![](https://docs.godotengine.org/en/stable/_images/new_theme.webp)
