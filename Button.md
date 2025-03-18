@@ -6,10 +6,14 @@ Botón de interacción que contiene texto e icono. Su apariencia se define media
 
 ![](https://docs.godotengine.org/es/4.x/_images/signals_05_add_button.webp)
 
+
+
+
 Un botón tiene muchas señales a las que puede responder: 
 
 ![](https://docs.godotengine.org/es/4.x/_images/signals_11_pressed_signals.webp)
 
+### Comportamiento: 
 
 Para usar esas señales a las que puede responder, hay que hacer: 
 * En primer lugar, asociar al botón un script (añadir) 
@@ -28,8 +32,23 @@ func _on_pressed() -> void:
 
 ```
 
-Comportamiento: 
 * se elimina ``pass``y se debe poner el código que se debe ejecutar al pulsar (press) el botón  
 
 
-https://docs.godotengine.org/en/stable/classes/class_button.html
+### Apariencia (themes)
+
+Todas las características de apariencia se pueden definir con un [[Theme]] que se puede definir en las propiedades de control del botón.  
+
+![](https://docs.godotengine.org/en/stable/_images/new_theme.webp)
+
+
+
+Ref:
+* https://www.youtube.com/watch?v=TRmKCdjh-DE
+* https://docs.godotengine.org/en/stable/tutorials/ui/gui_using_theme_editor.html
+
+
+---
+Referencias: 
+
+* https://docs.godotengine.org/en/stable/classes/class_button.html
