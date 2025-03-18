@@ -1,24 +1,27 @@
-Godot puede tiene nodos que permiten construir el Interfaz de Usuario (UI) mediante nodos de tipo ``Control`` https://docs.godotengine.org/en/stable/classes/class_control.html#class-control
+
+UI (Interfaz de Usuario) / GUI (INterfaz gráfico de Usuario) 
+
+<br> 
+## Control Nodes
+
+Godot tiene nodos específicos de tipo ``Control``  que permiten construir el Interfaz de Usuario (UI) https://docs.godotengine.org/en/stable/classes/class_control.html#class-control
 
 Los nodos se pueden clasificar en dos tipos: 
 
+* Nodos de **contenido** 
 
-### Controles de contenido 
+  * [Buttons](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button)
 
-* [Buttons](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button)
+  * [Labels](https://docs.godotengine.org/en/stable/classes/class_label.html#class-label)
 
-* 
-
-
-* [Labels](https://docs.godotengine.org/en/stable/classes/class_label.html#class-label)
-
-* [LineEdits](https://docs.godotengine.org/en/stable/classes/class_lineedit.html#class-lineedit) and [TextEdits](https://docs.godotengine.org/en/stable/classes/class_textedit.html#class-textedit)
+  * [LineEdits](https://docs.godotengine.org/en/stable/classes/class_lineedit.html#class-lineedit) and [TextEdits](https://docs.godotengine.org/en/stable/classes/class_textedit.html#class-textedit)
 
 
+* Nodos de **layout** 
+  * [BoxContainers](https://docs.godotengine.org/en/stable/classes/class_boxcontainer.html#class-boxcontainer)
+  * [Popups](https://docs.godotengine.org/en/stable/classes/class_popup.html#class-popup)
 
-### Controles de layout
-
-
+<br> 
 
 ## GUI skinning and themes
 
