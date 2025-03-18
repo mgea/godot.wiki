@@ -25,7 +25,23 @@ Si se quiere **usar la animación creada**, se puede asociar a un nodo a través
 * En el caso del nodo ``AnimationPlayer``, se puede poner directamente la función ``play()``
 * Se puede usar desde otros nodos llamando al objeto de animación ``$AnimationPlayer.play()```
 
+Funciones disponibles para control de animación (https://docs.godotengine.org/en/stable/classes/class_animationplayer.html) 
 
+```godotscript
+
+pause()
+play()
+stop()
+--
+
+
+[stop](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html#class-animationplayer-method-stop)(keep_state: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) = false)
+
+
+[pause](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html#class-animationplayer-method-pause)()
+
+
+```
 
 
 
