@@ -35,15 +35,6 @@ stop()
 ```
 
 
-[stop](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html#class-animationplayer-method-stop)(keep_state: [bool](https://docs.godotengine.org/en/stable/classes/class_bool.html#class-bool) = false)
-
-
-[pause](https://docs.godotengine.org/en/stable/classes/class_animationplayer.html#class-animationplayer-method-pause)()
-
-
-```
-
-
 
 
 
