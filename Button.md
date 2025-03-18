@@ -20,6 +20,8 @@ Al conectar "señal" con "script", aparecerá una función del tipo:
 ```
 extends Button
 
+func _ready():
+	print("Hello world!") 
 
 func _on_pressed() -> void:
 	pass # Replace with function body.
