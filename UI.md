@@ -11,8 +11,10 @@ Los nodos se pueden clasificar en dos tipos:
 
 * Nodos de **contenido** 
 
-  * [Buttons](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button)
+  * [Buttons](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button) de diferentes estilos
 
+    * [[Button]]
+    * [[CheckButton]]
   * [Labels](https://docs.godotengine.org/en/stable/classes/class_label.html#class-label)
 
   * [LineEdits](https://docs.godotengine.org/en/stable/classes/class_lineedit.html#class-lineedit) and [TextEdits](https://docs.godotengine.org/en/stable/classes/class_textedit.html#class-textedit)
