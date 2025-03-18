@@ -20,6 +20,17 @@ https://www.youtube.com/watch?v=V9kshvtj6s0
 
 
 
+Si se quiere **usar la animación creada**, se puede asociar a un nodo a través de un script (gdscript).
+
+* En el caso del nodo ``AnimationPlayer``, se puede poner directamente la función ``play()``
+* Se puede usar desde otros nodos llamando al objeto de animación ``$AnimationPlayer.play()```
+
+
+
+
+
+
+
 ### Animaciones anidadas con animationPlayer (tips)
 
 Cuando se usa animationPlayer con nodos en jerarquía, se guarda toda la animación con posiciones absolutas. Simplifica su manejo pero no permite reutilizarlas. 
