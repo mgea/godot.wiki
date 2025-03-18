@@ -1,5 +1,5 @@
 
-Botón de interacción que contiene texto e icono.
+Botón de interacción que contiene texto e icono. Su apariencia se define mediante [[Themes]]
 
 
 ``Control-> BaseButton -> Button``
