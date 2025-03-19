@@ -51,9 +51,6 @@ Algunas de las propiedades más habituales son:
 * Info y pasos sobre theme editor: https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/telling_a_story/all_theme_editor_areas#the-theme-editor
 
 
-![](https://school.gdquest.com/_next/image?url=%2Fmedia%2Fcourses%2Flearn_2d_gamedev_godot_4%2Fchapters%2F07.telling_a_story%2Fimages%2Fsg_01_270_without_nine_slice_scaling.png&w=2048&q=75)
-
-
 Se pueden guardar en un fichero con extensión ``.tres`` y aplicarlo a otros componentes. 
 
 Pasos para crear un ``Theme`` en Godot (video) 
@@ -69,6 +66,8 @@ Link: https://godot.land/curso-crear-themes-en-godot-engine/
 
 Un aspecto importante (y que ahorra mucho tiempo) es crear una hoja de texturas (una imagen) donde se contienen todas las texturas ordenadas en retícula. Se puede seleccionar una parte de esa hoja para aplicar al diseño del tema (estilo) 
 
+
+![StyleBoxTexture](https://school.gdquest.com/_next/image?url=%2Fmedia%2Fcourses%2Flearn_2d_gamedev_godot_4%2Fchapters%2F07.telling_a_story%2Fimages%2Fsg_01_270_without_nine_slice_scaling.png&w=2048&q=75)
 
 Recurso: Custom Panels Using Godot 4.0! https://www.youtube.com/watch?v=G98H_nai7F4
 
