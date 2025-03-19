@@ -46,6 +46,7 @@ Algunas de las propiedades más habituales son:
 * Color  
 * Font
 * Font size
+* Style (estilo, propiedades de fondo, forma..)
 
 * Info y pasos sobre theme editor: https://school.gdquest.com/courses/learn_2d_gamedev_godot_4/telling_a_story/all_theme_editor_areas#the-theme-editor
 
