@@ -70,3 +70,10 @@ Crear nodo ``AnimatedSprite2D``
 ![](https://docs.godotengine.org/en/stable/_images/2d_animation_tree1.webp)
 
 
+Hay que usar un spritesheet con todos los movimientos del personaje 
+
+![spritesheet](https://opengameart.org/sites/default/files/styles/medium/public/Male%20Sprite_0.png)
+
+Tutorial. https://www.youtube.com/watch?v=5k2eD_57_qA 
+
+
