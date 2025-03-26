@@ -54,6 +54,19 @@ Para ello, un consejo es sacar de la jerarquía los nodos que se van a animar (y
 
 * [BBAAteaser](https://github.com/mgea/godot/blob/main/bbaateaser) 
 
-## 2D sprite animation 
+## AnimationSprite2D  
 
-https://docs.godotengine.org/en/latest/tutorials/2d/2d_sprite_animation.html
+Animación 2D usando sprites.
+
+
+Info:   https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html
+
+![](https://docs.godotengine.org/en/stable/_images/2d_animation_run_preview.gif)
+
+Ejemplo: https://github.com/mgea/godot/tree/main/animatedSprite_basic
+
+Crear nodo ``AnimatedSprite2D``
+
+![](https://docs.godotengine.org/en/stable/_images/2d_animation_tree1.webp)
+
+
