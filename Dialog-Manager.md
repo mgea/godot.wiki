@@ -6,7 +6,7 @@
 Dialog Manager (Nathan Hoad) es un un sistema de diálogo que se incorpora a Godot como plugin. 
 
 La instalación: 
-* descargar desde: https://godotengine.org/asset-library/asset/1207 
+* descargar desde aquí versión 3.5 para Godot 4.4.X: https://github.com/nathanhoad/godot_dialogue_manager/releases 
 
 * Información github: https://github.com/nathanhoad/godot_dialogue_manager
 * Página del creador: https://dialogue.nathanhoad.net/
