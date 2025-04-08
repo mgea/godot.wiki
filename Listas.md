@@ -15,6 +15,28 @@ var lista = ["uno", "dos", "tres"]
 
 ```
 
+La forma más sencilla de recorrer una lista es con la función ``for```
+(https://www.youtube.com/watch?v=j7Yv-MF2HKY) 
+
+```
+
+var lista = ["uno", "dos", "tres"]
+for i in lista.size(): 
+  print(lista[i])
+```
+
+Funciones más habituales: 
+
+* size() Devuelve el número de elementos de la lista 
+
+  `` var i = lista.size() ``
+
+* has(value) devuelve true/false si está el elemento en la lista
+
+``` 
+   var v = lista.has("dos")
+   if (v == true):  
+```
 
 
 
