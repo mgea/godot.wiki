@@ -1,6 +1,11 @@
 
+Hay dos modos de animación: 
+* ``AnimationPlayer`` - crea un nodo con linea de tiempo que establece animación por interpolación entre keyframes
+* ``AnimatedSprite2D`` - crea un ciclo de animación partiendo de una lista de sprites (o de una spritesheet)
 
-## Animation Player 
+
+
+## AnimationPlayer 
 
 https://docs.godotengine.org/en/latest/tutorials/animation/introduction.html
 
@@ -33,8 +38,6 @@ pause()
 play()
 stop()
 ```
-
-
 
 
 
