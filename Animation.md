@@ -77,6 +77,15 @@ Hay que usar un spritesheet con todos los movimientos del personaje
 
 ![spritesheet](https://opengameart.org/sites/default/files/styles/medium/public/Male%20Sprite_0.png)
 
+Funciones disponibles para control de animación (https://docs.godotengine.org/en/stable/classes/class_animationplayer.html)
+
+```
+pause()
+play("animation")
+stop()
+```
+
+
 Tutorial. https://www.youtube.com/watch?v=5k2eD_57_qA 
 
 
