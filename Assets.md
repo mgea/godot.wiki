@@ -53,6 +53,10 @@ https://opengameart.org/content/assets-free-ui-flowers-nature-kit-interface
 * https://itch.io/game-assets/tag-female-protagonist/tag-sprites
 
 
+https://butterymilk.itch.io/awfully-sweet
+
+https://img.itch.zone/aW1hZ2UvMTU2Mzc5Ni85OTU5MjMwLnBuZw==/original/0aWe4c.png
+
 https://witpop.itch.io/sprite-pack-female-dark-hair
 
 ![](https://img.itch.zone/aW1hZ2UvMjA3NjUwLzk3NDcyNi5wbmc=/794x1000/36zQ2f.png)
