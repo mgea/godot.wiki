@@ -28,3 +28,4 @@ La instalación:
 * Información github: https://github.com/nathanhoad/godot_dialogue_manager
 * Página del creador: https://dialogue.nathanhoad.net/
  
+Comparativa entre Dialog Manger y Dialogic -> Dialogue Manager vs Dialogic: Godot 4 Addons https://www.youtube.com/watch?v=gic0lwYvieQ
