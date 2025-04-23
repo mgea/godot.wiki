@@ -7,11 +7,14 @@ Dialogic 2 es un **plugin de Godot para crear Sistemas de diálogo**.
 
 
 
-## Instalación 
+## 1 Instalación 
 
-Se instala el fichero ZIP como un plugin (https://www.youtube.com/watch?v=08HHSQGXfgM) para ello: 
+Se instala el fichero ZIP como un **plugin**, para ello: 
+La ubicación del fichero de Dialogic que hay que descargar se encuentra en: https://github.com/dialogic-godot/dialogic/releases 
 * se descomprime y aparecerá una carpeta llamada ``addons`` que se arrastra al sistema de archivos del proyecto nuevo (en ``res://``)
-* se activa en opción de menú: ``Proyecto > Configuración del proyecto > Plugins ```
+* se activa en opción de menú: ``Proyecto > Configuración del proyecto > Plugins``
+
+Video paso a paso: https://www.youtube.com/watch?v=7PuPU0Mrl_g
 
 -----
 
