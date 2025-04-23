@@ -17,6 +17,7 @@ Se instala el fichero ZIP como un plugin (https://www.youtube.com/watch?v=08HHSQ
 
 
 ### Dialog Manager - alternativa 
+
 ![DM](https://raw.githubusercontent.com/nathanhoad/godot_dialogue_manager/v1.x/docs/icon.png)
 
 Existen otras alternativas como Dialog Manager (Nathan Hoad) es un un sistema de diálogo que se incorpora a Godot como plugin (https://godotengine.org/asset-library/asset/3654) 
