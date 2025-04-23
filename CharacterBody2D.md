@@ -10,8 +10,11 @@ Otro objeto similar pero para objetos estáticos o NPC (non playable characters)
 
 Normalmente puede contener:
 *  una sola imagen, [Ejemplo](https://github.com/mgea/godot/tree/main/moveSprite)
+
 ![](https://camo.githubusercontent.com/53d4e49d57bc710dd0a0ab882a1e83fc0fad98c1426505e2922af0032e1b3d38/68747470733a2f2f646f63732e676f646f742e636f6d6d756e6974792f5f696d616765732f6b627363656e652e77656270)
+
 * o bien un nodo con animaciones (de sprite) [Ejemplo](https://github.com/mgea/godot/blob/main/moveanimatedSprite/)
+
 ![](https://github.com/mgea/godot/raw/main/moveanimatedSprite/animatedPlayer.png)
 
 
