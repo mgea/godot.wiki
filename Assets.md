@@ -55,7 +55,7 @@ https://opengameart.org/content/assets-free-ui-flowers-nature-kit-interface
 
 https://butterymilk.itch.io/awfully-sweet
 
-https://img.itch.zone/aW1hZ2UvMTU2Mzc5Ni85OTU5MjMwLnBuZw==/original/0aWe4c.png
+![](https://img.itch.zone/aW1hZ2UvMTU2Mzc5Ni85OTU5MjMwLnBuZw==/original/0aWe4c.png)
 
 https://witpop.itch.io/sprite-pack-female-dark-hair
 
