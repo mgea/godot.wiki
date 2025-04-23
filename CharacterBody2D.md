@@ -18,6 +18,18 @@ Normalmente puede contener:
 ![](https://github.com/mgea/godot/raw/main/moveanimatedSprite/animatedPlayer.png)
 
 
+### Forma de colisión (ColisionShape)
+
+Además, habrá que incluir una zona (rectabgular, ovalada, o forma libre) que defina la zona de colisión
+
+
+### Camara2D 
+
+Se puede asociar un nodo ``Camera2D`` para que la escena siga al personaje. 
+
+Video explicativo: https://www.youtube.com/watch?v=9q7sd1aBBBY
+
+
 
 ## Movimiento 
 
