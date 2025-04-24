@@ -17,17 +17,35 @@ La ubicación del fichero de Dialogic que hay que descargar se encuentra en: htt
 Video paso a paso: https://www.youtube.com/watch?v=7PuPU0Mrl_g
 
 
+## 2 Dialogos  
+
+Los diálogos son secuencias de narración donde podemos incrustar en nuestro juego. El editor es el siguiente:
+
+![](https://docs.dialogic.pro/media/timeline_editor.png)
+
+Información de cómo usar: https://docs.dialogic.pro/getting-started.html
+
+## 3 Character 
+
+Son los personajes que hablan. Tienen un nombre, un color, pueden tener diferentes expresiones (y cada una de ellas puede tener asociada una imagen) 
+
+![](https://docs.dialogic.pro/media/character_editor.png)
+
+ 
+Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
 
-## 2 Ejemplo explicado paso a paso
 
-Vamos a ver walking_player_Dialogic  https://github.com/mgea/godot/tree/main/Dialogic_example
+## 4 Estilo/Layout 
+
+Se refiere a la caja contenedora del diálogo. 
+ 
 
 
+## 3 Iniciar 
 
-<br>
 
-<br>
+Desde cualquier scr
 
 
 -----
