@@ -21,8 +21,13 @@ Video paso a paso: https://www.youtube.com/watch?v=7PuPU0Mrl_g
 
 ## 2 Ejemplo explicado paso a paso
 
-https://github.com/mgea/godot/tree/main/Dialogic_example
+Vamos a ver walking_player_Dialogic  https://github.com/mgea/godot/tree/main/Dialogic_example
 
+
+
+<br>
+
+<br>
 
 
 -----
