@@ -10,7 +10,7 @@ Para ello, hay que instalar previamente un paquete (.tpz) que contiene extension
 * [Export templates](https://github.com/godotengine/godot/releases/download/4.4.1-stable/Godot_v4.4.1-stable_export_templates.tpz)
 Used to export your games to all supported platforms
 
-El firchero puede ocupar aprox. 1GB de espacio
+El fichero puede ocupar aprox. 1GB de espacio
 
 ## 2 - Instalar en Godot 
 
