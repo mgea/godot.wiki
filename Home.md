@@ -41,7 +41,11 @@ https://godotengine.org/
 Recursos:
 
 * Godot Land https://godot.land/
-* Godot Doc  https://docs.godotengine.org/es/4.x/community/tutorials.html*
+* Godot Doc  https://docs.godotengine.org/es/4.x/community/tutorials.html
+* Godot Asset library https://godotengine.org/asset-library
+
+
+
 
 
 
