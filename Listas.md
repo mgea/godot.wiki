@@ -1,4 +1,7 @@
-La formas más sencilla de almacenar listas de datos son: 
+Las listas (arrays) son una estructura de datos para almacenar un conjunto de datos (que pueden ser de distinto tipo) y se acceden por la posición que ocupa.
+
+¿Qué es un array? (video): https://godot.land/godot-gdscript-arrays/
+
 
 ## Array 
 
