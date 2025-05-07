@@ -2,6 +2,7 @@ Las listas (arrays) son una estructura de datos para almacenar un conjunto de da
 
 ¿Qué es un array? (video): https://godot.land/godot-gdscript-arrays/
 
+![](https://godot.land/wp-content/uploads/2023/06/Como-usar-los-arrays.webp)
 
 ## Array 
 
