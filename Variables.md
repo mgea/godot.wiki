@@ -46,6 +46,7 @@ Las variables globales que queremos usarlas entre diferentes escenas, se hace cr
 
 ![](https://docs.godotengine.org/en/latest/_images/autoload_example.webp)
 
+> Video explicativo de [cómo crear variables globales](https://www.youtube.com/watch?v=sc-tEPdLZhk)
 
 
 ## Escenas globales 
