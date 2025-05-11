@@ -42,8 +42,7 @@ INfo: https://docs.godotengine.org/en/stable/classes/class_dictionary.html
 
 Ejemplos: 
 * FileIO -> https://github.com/mgea/godot/tree/main/fileIO
-* Quizz_panel_json -> [https://github.com/mgea/godot/tree/main/QUIZZ
-
+* Quizz_panel_json -> https://github.com/mgea/godot/tree/main/quizz
 
 
 
