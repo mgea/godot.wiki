@@ -38,8 +38,11 @@ Características:
 
 INfo: https://docs.godotengine.org/en/stable/classes/class_dictionary.html
 
+<br>
 
-
+Ejemplos: 
+* FileIO -> https://github.com/mgea/godot/tree/main/fileIO
+* Quizz_panel_json -> [https://github.com/mgea/godot/tree/main/QUIZZ
 
 
 
