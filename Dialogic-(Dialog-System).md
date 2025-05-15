@@ -25,6 +25,33 @@ Los diálogos son secuencias de narración donde podemos incrustar en nuestro ju
 
 Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
+
+TIPS: 
+
+* **Comenzar diálogo**
+  Para comenzar un diálogo (que se llame por ejemplo "dialogo1.dtl"), hay que usar la función: ``Dialogic.start("dialogo1")``
+  > No se puede poner ni extensión ni path para acceder al fichero 
+
+
+* **Señales**
+  Si queremos conectar con acciones fuera de Dialogic, lo más sencillo es **emitir señales**
+  ref: https://docs.dialogic.pro/dialogic-signals.html
+  
+  Habría que hacer lo siguiente: 
+  * Conectar señal (en código gdscript) 
+
+```
+func _ready():
+     Dialogic.signal_event.connect(_on_dialogic_signal)
+
+func _on_dialogic_signal(argument:String):
+    if argument == "pasar_escena3":
+        print("Fin del diálogo, hay que saltar a escena 3")
+```
+
+
+
+
 ## 3 Character 
 
 Son los personajes que hablan. Tienen un nombre, un color, pueden tener diferentes expresiones (y cada una de ellas puede tener asociada una imagen) 
