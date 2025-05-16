@@ -68,7 +68,7 @@ Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
 Se refiere a la caja contenedora del diálogo. Por defecto es simplemente una línea sin imágenes. 
  
-
+![](https://github.com/mgea/godot/blob/main/Dialogic_example/estilos_dialogic.png)
 
 ## 5 Variables 
 
