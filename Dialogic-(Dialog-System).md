@@ -89,6 +89,9 @@ Info: https://docs.dialogic.pro/variables.html
 
 
 
+Ejemplos: https://github.com/mgea/godot/tree/main/Dialogic_example
+
+
 
 
 -----
