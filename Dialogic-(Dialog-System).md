@@ -62,15 +62,7 @@ Las imágenes (**Portraits**) lo más sencillo es cargarlas desde una carpeta. I
  
 Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
-
-
-## 4 Estilo/Layout 
-
-Se refiere a la caja contenedora del diálogo. Por defecto es simplemente una línea sin imágenes. 
- 
-![](https://github.com/mgea/godot/blob/main/Dialogic_example/estilos_dialogic.png)
-
-## 5 Variables 
+## 4 Variables 
 
 
 Se pueden crear variables dentro del diálogo (para tomar decisiones, o recordar datos como nombres) dell siguietne modo: 
@@ -86,6 +78,15 @@ print(Dialogic.VAR.Group.other_variable)
 
 
 Info: https://docs.dialogic.pro/variables.html
+
+
+
+## 5 Estilo/Layout 
+
+Se refiere a la caja contenedora del diálogo. Por defecto es simplemente una línea sin imágenes. 
+ 
+![](https://github.com/mgea/godot/blob/main/Dialogic_example/estilos_dialogic.png)
+
 
 
 
