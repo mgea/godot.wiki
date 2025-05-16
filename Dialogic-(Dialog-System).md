@@ -58,6 +58,7 @@ Son los personajes que hablan. Tienen un nombre, un color, pueden tener diferent
 
 ![](https://docs.dialogic.pro/media/character_editor.png)
 
+Las imágenes (**Portraits**) lo más sencillo es cargarlas desde una carpeta. Idealmente lo mejor es **tener todas las imágenes de un personaje en una carpeta **para que se pueda subir más fácilmente y asignarlas a diferentes expresiones. 
  
 Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
@@ -65,14 +66,29 @@ Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
 ## 4 Estilo/Layout 
 
-Se refiere a la caja contenedora del diálogo. 
+Se refiere a la caja contenedora del diálogo. Por defecto es simplemente una línea sin imágenes. 
  
 
 
-## 3 Iniciar 
+## 5 Variables 
 
 
-Desde cualquier scr
+Se pueden crear variables dentro del diálogo (para tomar decisiones, o recordar datos como nombres) dell siguietne modo: 
+
+set {variable_name} = 20
+
+Se pueden usar desde fuera (script) con ``Dialogic.VAR``
+
+```
+Dialogic.VAR.my_variable = 20
+print(Dialogic.VAR.Group.other_variable)
+````
+
+
+Info: https://docs.dialogic.pro/variables.html
+
+
+
 
 
 -----
