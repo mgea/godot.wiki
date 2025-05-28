@@ -27,4 +27,34 @@ Las plantillas se pueden instalar de varios modos:
 ![](https://docs.godotengine.org/es/4.x/_images/export_error.png)
 
 
+
+En PRADO tenemos una copia del fichero necesario que hay que incluir a Godot para poder exportar, se llama 
+[Godot v4.4-stable export templates](https://pradogrado2425.ugr.es/mod/resource/view.php?id=350200) y tiene que ser de la misma versión de la de Godot que usamos (4.4) no (4.4.1) 
+
+Una vez instalado esa extensión, ya hacemos los siguientes pasos:
+
+PARA EXPORTAR 
+
+1) Opcion exportar (dentro de Project) 
+
+![export](https://docs.godotengine.org/es/4.x/_images/export.png)
+
+
+2) Añadir **tipo de exportación** (opción "Añadir")
+
+![add](https://docs.godotengine.org/es/4.x/_images/export_dialog.png)
+
+3) Seleccionar Web (si queremos subir a servidor de itch.io) 
+
+![image](https://github.com/user-attachments/assets/422bc35e-da12-4045-a70c-ac805d059df9)
+
+
+4) El resultado se guarda en una carpeta diferente. En caso de exportación Web, para poder subir a itch.io debemos hacer: 
+  * se renombra el fichero nombreproyecto.index a ``index.html``
+  * Se comprime en un archivo zip 
+
+Ver cómo subir a itch.io -> https://github.com/mgea/godot/tree/main/itchio
+
+5) PAra otras exportaciones (.exe, mac...) seguir las instrucciones. 
+
 recursos: https://docs.godotengine.org/es/4.x/tutorials/export/exporting_projects.html 
