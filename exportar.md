@@ -33,9 +33,9 @@ En PRADO tenemos una copia del fichero necesario que hay que incluir a Godot par
 
 Una vez instalado esa extensión, ya hacemos los siguientes pasos:
 
-PARA EXPORTAR 
+## 3 EXPORTAR PROYECTO 
 
-1) Opcion exportar (dentro de Project) 
+1) Elegimos opción exportar (dentro de Project) 
 
 ![export](https://docs.godotengine.org/es/4.x/_images/export.png)
 
