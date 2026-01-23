@@ -1,11 +1,13 @@
 ## Godot engine, Wiki 
 
+[<-Godot repo](https://github.com/mgea/godot/) Volver al repo de Godot con ejercicios 
+
+---
+
+
 Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](https://github.com/mgea)
 
 Contenido en formato Wiki sobre Godot versión 4.X (https://godotengine.org/) 
-
-[<-Godot repo](https://github.com/mgea/godot/) Volver al repo de Godot con ejercicios 
-
 
 
 ## Contenidos
