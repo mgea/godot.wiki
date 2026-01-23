@@ -1,4 +1,6 @@
-# Godot engine, Wiki 
+## Godot engine, Wiki 
+
+Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](https://github.com/mgea)
 
 Contenido en formato Wiki sobre Godot versión 4.X (https://godotengine.org/) 
 
