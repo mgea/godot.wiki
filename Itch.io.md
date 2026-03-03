@@ -31,3 +31,8 @@ Una vez registrado la cuenta gratuita se puede añadir los proyectos exportados 
 
 - Visibility & access 
   > Marcar como público para que todos puedan 
+
+
+
+Más info en: https://github.com/mgea/godot/tree/main/itchio
+
