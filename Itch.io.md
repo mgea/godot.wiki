@@ -1,13 +1,22 @@
 Itch.io (https://itch.io/) es una plataforma para publicar juegos de forma gratuita, e incluso se pueden monetizar 
 
 
-Para ello, una vez registrado la cuenta gratuita se puede añadir los proyectos exportados. 
+### 1 Preparación para exportación
 
 La exportación de proyectos desde Godot se debería hacer del siguiente modo: 
 
 - Exportar a HTML en una nueva carpeta
 - renombrar el fichero .html a index.html 
 - comprimir a ZIP 
+
+
+### 2 Crear cuenta en Itch.io 
+
+Creamos cuenta en https://itch.io/
+
+Una vez registrado la cuenta gratuita se puede añadir los proyectos exportados en el Dashboard https://itch.io/dashboard
+
+
 
 ### Propiedades 
 
