@@ -47,7 +47,7 @@ Unlike some proprietary engines, Godot is **entirely free to use with no royalti
 
 ## Referencias
 
-* [Resumen en video](https://godot.land/que-es-godot-engine/)
+* [Resumen en video](https://godot.land/que-es-godot-engine/) -> https://www.youtube.com/watch?v=5M3NworyU-o
 * Averageguymedianow (2024) What is Godot Engine? - https://medium.com/@averageguymedianow/what-is-godot-engine-0eac30214bf2
 * Alexander Brazie - Best Game Engines for Beginner Game Developers in 2024. https://gamedesignskills.com/game-development/video-game-engines/
 * Godot-land https://godot.land/que-es-godot-engine/
