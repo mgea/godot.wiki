@@ -6,8 +6,7 @@ Godot Engine is an open-source, cross-platform **game engine** used to develop 2
 
 Un Game Engine maneja diferentes tipos de componentes necesarios para crear el producto final.
 
-![game engine](https://cdn-jbaml.nitrocdn.com/TslETkoQPZQfqKchqmbgIbVlJeZplxgv/assets/images/optimized/rev-2fa9a72/gamedesignskills.com/wp-content/uploads/2022/12/video-game-engine-components.jpeg)
-
+Game engine fundamentos:
 
 * **Physics engine**: Together, [game physics](https://gamedesignskills.com/game-development/video-game-physics/) and collision engines will work to detect collisions in-game and calculate the results. In other words, it lets you simulate laws of physics inside your game. 
 * **Artificial intelligence** (AI): In games, AI gives non-playable characters (NPCs) responsive, intelligent behaviors. The more sophisticated the AI, the more realistic in-game scenarios can become. 
@@ -50,4 +49,5 @@ Unlike some proprietary engines, Godot is **entirely free to use with no royalti
 * [Resumen en video](https://godot.land/que-es-godot-engine/) -> https://www.youtube.com/watch?v=5M3NworyU-o
 * Averageguymedianow (2024) What is Godot Engine? - https://medium.com/@averageguymedianow/what-is-godot-engine-0eac30214bf2
 * Alexander Brazie - Best Game Engines for Beginner Game Developers in 2024. https://gamedesignskills.com/game-development/video-game-engines/
-* Godot-land https://godot.land/que-es-godot-engine/
+* Godot-land https://godot.land/que-es-godot-engine/ https://web.archive.org/web/20250321051651/https://godot.land/
+
