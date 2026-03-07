@@ -5,7 +5,9 @@
 GDScript is easy to learn with a syntax similar to Python where the code is indented rather than using lots of brackets and semicolons.
 
 
-Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/
+Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/ 
+Canal youtube: https://www.youtube.com/@devmark404
+
 
 * GDScript Sintaxis 
 * [Godot 4 Comentarios en GDScript](https://godot.land/godot-gdscript-comentarios/)
