@@ -29,6 +29,7 @@ Esto significa que solo GDScript puede usar estas palabras, así que no debes cr
 | ----  | ----       | ---- |
 | <img src="https://web.archive.org/web/20240303123126im_/https://i.ytimg.com/vi/NjLEpBm-k_0/hqdefault.jpg" width="200">    |   [link](https://www.youtube.com/watch?v=NjLEpBm-k_0)  |    Básico  |
 | <img src="https://web.archive.org/web/20250315212926im_/https://godot.land/wp-content/uploads/2024/09/Crea-tu-primer-proyecto-en-Godot-y-GDScript-480x270.webp" width="200">        | [link](https://www.youtube.com/watch?v=urmp5NC6CII&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=5)     |   Básico   |
+| <img src="https://web.archive.org/web/20250315212926im_/https://godot.land/wp-content/uploads/2023/04/Godot-4-Variables-y-Tipado-Estatico-en-Gdscript-768x432.webp" width="200">        | [link](https://www.youtube.com/watch?v=PSG2_9LW2eQ&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=9)     |   Intermedio   |
 
 
 
