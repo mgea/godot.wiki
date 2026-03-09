@@ -34,6 +34,7 @@ Estas **palabras son reservadas**. Esto significa que solo GDScript puede usar e
 |  <img src="https://i.ytimg.com/vi/cf_q39Km1v0/maxresdefault.jpg" width="200">    |   [link](https://www.youtube.com/watch?v=cf_q39Km1v0&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=25)   |    |
 | <img src="https://i.ytimg.com/vi/VUtTtmvn7UI/sddefault.jpg" width="200">        | [link](https://www.youtube.com/watch?v=VUtTtmvn7UI&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=26)     |   Intermedio   |
 | <img src="https://i.ytimg.com/vi/Cv7lRT7BDNo/maxresdefault.jpg" width="200">        | [link](https://www.youtube.com/watch?v=Cv7lRT7BDNo&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=27)     |   Intermedio   |
+| <img src="https://i.ytimg.com/vi/uo-gujytO68/maxresdefault.jpg" width="200">        | [link](https://www.youtube.com/watch?v=ItrxXyORGOI&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=30)     |   Intermedio   |
 
 
 
