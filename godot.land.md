@@ -1,7 +1,4 @@
-# godot.land
-
 Recuperación de la página a partir de Web Archive https://godot.land/curso-de-gdscript-basico-para-godot/
-
 
 ## ¿Que es GDScript?
 
@@ -14,18 +11,20 @@ Usar GDScript es como hablar en inglés y por eso es recomendable escribir nuest
 Aquí tienes un ejemplo de varias palabras que tiene este lenguaje de programación, como puedes notar estan en ingles.
 
 PALABRA	SIGNIFICADO
-* var	Variable
-* const	Constante
-* func	Función
-* if	Si
-* for	crear un bucle (para)
-* return Volver, regresar, devolver
-* print	Imprimir, imprimirse, publicar
-Y por cierto estas son palabras reservadas.
+* ``var``	Variable
+* ``const``	Constante
+* ``func``	Función
+* ``if``	Si
+* ``for``	crear un bucle (para)
+* ``return`` Volver, regresar, devolver
+* ``print``	Imprimir, imprimirse, publicar
 
-Esto significa que solo GDScript puede usar estas palabras, así que no debes crear variables que se llamen cómo estas palabras.
+Estas **palabras son reservadas**. Esto significa que solo GDScript puede usar estas palabras, así que no debes crear variables que se llamen cómo estas palabras.
 
-| Video | ENlace     | Info     |
+
+
+
+| Video | Enlace     | Info     |
 | ----  | ----       | ---- |
 | <img src="https://web.archive.org/web/20240303123126im_/https://i.ytimg.com/vi/NjLEpBm-k_0/hqdefault.jpg" width="200">    |   [link](https://www.youtube.com/watch?v=NjLEpBm-k_0)  |    Básico  |
 | <img src="https://web.archive.org/web/20250315212926im_/https://godot.land/wp-content/uploads/2024/09/Crea-tu-primer-proyecto-en-Godot-y-GDScript-480x270.webp" width="200">        | [link](https://www.youtube.com/watch?v=urmp5NC6CII&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=5)     |   Básico   |
