@@ -2,7 +2,7 @@
 **GDScript** es un lenguaje de programación utilizado para crear videojuegos con el motor de juegos [Godot](https://godot.land/que-es-godot-engine/) Engine, es un lenguaje es muy parecido a **python** o **Javascript** además es muy fácil de aprender y utilizar, ya que se enfoca en la simplicidad y la eficiencia.
 
 
-Aquí puedes practicar con el GDSscipt Playground: https://gdscript-online.github.io/
+Aquí puedes practicar con el GDScript Playground: https://gdscript-online.github.io/
 
 
 ## Sintaxis
@@ -146,5 +146,6 @@ Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-
   * https://godot.land/curso-de-gdscript-basico-para-godot/
   * https://docs.godotengine.org/es/4.x/tutorials/scripting/gdscript/gdscript_advanced.html  
 
+* GDScript Playground: https://gdscript-online.github.io/
 * Referencia lenguaje en Youtube:  https://www.youtube.com/watch?v=BMSbN8to__s&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=2
 * Canal youtube: https://www.youtube.com/@devmark404
