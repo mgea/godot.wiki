@@ -113,7 +113,7 @@ for i in range(3):
 
 
 
-## Funciones
+### Funciones
 
 Las funciones son bloques de código que realizan una tarea específica, y pueden ser llamadas o ejecutadas cuando se necesiten. Se escriben con la palabra reservada **func**, con una lista de argumentos entre paréntesis y con la sintaxis de un bloque. Se pueden crear nuevas o usar unas predefinidas que tiene un comportamiento (las funciones callbacks)
 
