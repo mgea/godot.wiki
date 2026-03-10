@@ -1,7 +1,5 @@
 ## Nodos
 
-
-
 En Godot, todo es un Nodo. Un nodo es un objeto que tiene un nombre y una función específica (son los **átomos**) 
 
 Los nodos son objetos que encapsulan datos (forma, valores) y comportamiento como bloques de construcción.  Existen diferentes tipologías de nodos que se clasifican en: 
@@ -71,4 +69,5 @@ Los nodos emiten señales cuando un evento ocurre. Esta característica te permi
 
 ## Scripting: GDScript
 
-Es el lenguaje principal. Se parece mucho a Python y está integrado totalmente en el editor. No necesitas instalar programas externos para programar; el editor de código ya está ahí.
+Es el lenguaje principal. Se parece mucho a Python y está integrado totalmente en el editor. No necesitas instalar programas externos para programar; el editor de código ya está ahí. Sintaxis de [[GDScript]] 
+
