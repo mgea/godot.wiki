@@ -10,12 +10,10 @@ Aquí puedes practicar con el GDSscipt Playground: https://gdscript-online.githu
 https://docs.godotengine.org/es/3.5/tutorials/scripting/gdscript/gdscript_basics.html
 
 
-GDScript se basa en Python. Esto significa que no usa llaves {} para cerrar bloques de código, sino espacios o tabulaciones.
-* Si una línea está dentro de una función, debe llevar un Tab. Esto mantiene el código limpio y legible a la fuerza.
-* Los bloques, al igual que en Python, los bloques de código no se definen con llaves { } ni con palabras clave como end. Se definen exclusivamente mediante la indentación (sangría) y los dos puntos :
+GDScript se basa en Python. Esto significa que no usa llaves {} para cerrar bloques de código, sino espacios o tabulaciones.  Aquí (https://ellibrodepython.com/sintaxis-python) se pueden ver algunas de las características principales como por ejemplo:
 
-
-La sintaxis del lenguaje GDScript es muy parecida a la de python. Aquí (https://ellibrodepython.com/sintaxis-python) se pueden ver algunas de las características principales 
+* Si una línea está dentro de una función, debe llevar un ``Tab``. Esto mantiene el código limpio y legible a la fuerza.
+* Los bloques, al igual que en Python, los bloques de código no se definen con llaves { } ni con palabras clave como end. Se definen exclusivamente mediante la indentación (sangría) y los dos puntos ``:``
 
 * Cada línea es una sentencia 
 
@@ -104,9 +102,9 @@ if vida <= 0:
     morir()
 else:
     continuar_peleando()
-Bloques de Bucles (for, while)
-Para repetir acciones.
 ```
+
+Bloques de Bucles (for, while) para repetir acciones.
 
 ```Python
 for i in range(3):
@@ -132,42 +130,21 @@ Las Funciones "Mágicas" (Callbacks) que contiene cada objeto **Nodo**. Godot ya
 
 
 
-Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/ 
-Canal youtube: https://www.youtube.com/@devmark404
-
-
-* GDScript Sintaxis 
-* [Godot 4 Comentarios en GDScript](https://godot.land/godot-gdscript-comentarios/)
-* [Godot 4 Variables en GDScript](https://godot.land/godot-gdscript-variables/)
-
-
-* [Godot 4 Operadores Aritméticos En GDScript](https://godot.land/godot-gdscript-operadores-aritmeticos/)
-* [Godot 4 Operadores De Comparación En GDScript](https://godot.land/godot-gdscript-operadores-de-comparacion/)
-
-<br>
 
 
 
-
-Hay funciones que se lanzan cuando empieza a usarse un objeto, y que tienen una sintaxis y nombre especial 
-
-```
-func _ready():
-    print(' comienza aquí')
-
-```
-
-
-## Variables
 
 
 
 <br> 
 
 ## Referencias:
+
+Vamos a seguir el curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/ (https://github.com/mgea/godot/wiki/godot.land) 
  
-* Qué es GDSCript https://godot.land/que-es-gdscript/
-* Curso básico de GDScript para Godot https://godot.land/curso-de-gdscript-basico-para-godot/
+* Qué es GDScript 
+  * https://godot.land/curso-de-gdscript-basico-para-godot/
+  * https://docs.godotengine.org/es/4.x/tutorials/scripting/gdscript/gdscript_advanced.html  
 
-* Referencia lenguaje. https://docs.godotengine.org/es/4.x/tutorials/scripting/gdscript/gdscript_basics.html
-
+* Referencia lenguaje en Youtube:  https://www.youtube.com/watch?v=BMSbN8to__s&list=PLgI0I_tQQ38LFw7SZX2U3S-eKT-FrC1-Y&index=2
+* Canal youtube: https://www.youtube.com/@devmark404
