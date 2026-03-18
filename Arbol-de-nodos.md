@@ -1,6 +1,6 @@
 
 
-Godot crear las escenas como un árbol de nodos con estructura jerárquica. 
+Godot crea las escenas como un árbol de nodos con estructura jerárquica. 
 
 Por ejemplo, en este árbol: 
 
