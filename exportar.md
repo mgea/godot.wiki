@@ -33,7 +33,24 @@ En PRADO tenemos una copia del fichero necesario que hay que incluir a Godot par
 
 Una vez instalado esa extensión, ya hacemos los siguientes pasos:
 
-## 3 EXPORTAR PROYECTO 
+
+## 3 CONFIGURACION 
+
+
+Es importante revisar la configuración del proyecto, sobre todo el  **tamaño de ventana** y la forma de redimensionamiento ya que en la web es habitual que la ventana de visualización tenga proporciones variables. Para ello, vamos a: 
+
+
+Proyecto > Configuración de Proyecto > Visualización
+  > Ventana > **Ancho y alto del Viewport** 
+
+  * 1152 x 648 (son los valores por defecto, se recomienda usar los que se adapten a tu proyecto)
+
+  > Ventana > **Estirar** 
+      
+  * Hay varias opciones, pero la recomendada es **canvas_item** para que se muestren sólo los objetos que están DENTRO de la ventana (fuera puede haber elementos ocultos), y Aspecto=KEEP 
+
+
+## 4 EXPORTAR PROYECTO 
 
 1) Elegimos opción exportar (dentro de Project) 
 
@@ -55,6 +72,6 @@ Una vez instalado esa extensión, ya hacemos los siguientes pasos:
 
 Ver cómo subir a itch.io -> https://github.com/mgea/godot/tree/main/itchio
 
-5) PAra otras exportaciones (.exe, mac...) seguir las instrucciones. 
+5) Para otras exportaciones (.exe, mac...) seguir las instrucciones. 
 
 recursos: https://docs.godotengine.org/es/4.x/tutorials/export/exporting_projects.html 
