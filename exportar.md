@@ -34,7 +34,7 @@ En PRADO tenemos una copia del fichero necesario que hay que incluir a Godot par
 Una vez instalado esa extensión, ya hacemos los siguientes pasos:
 
 
-## 3 CONFIGURACION 
+## 3 Configuración Ventana
 
 
 Es importante revisar la configuración del proyecto, sobre todo el  **tamaño de ventana** y la forma de redimensionamiento ya que en la web es habitual que la ventana de visualización tenga proporciones variables. Para ello, vamos a: 
