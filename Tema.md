@@ -1,0 +1,44 @@
+En Godot Engine, un **Theme** (Tema) es un recurso que define la apariencia visual de toda tu **interfaz de usuario (UI) de forma centralizada**.
+
+Un Theme permite modificar cuatro propiedades principales de los nodos de control (Control nodes):
+
+* Iconos: Las imágenes que usan los checkboxes, flechas de menús desplegables, etc.
+
+* Estilos (StyleBox): Define si un botón tiene bordes redondeados, sombras, texturas o colores planos para diferentes estados (presionado, encima, deshabilitado).
+
+* Fuentes: El tipo de letra (.ttf o .otf) y su tamaño.
+
+* Colores: El color del texto en etiquetas, botones o campos de entrada.
+
+Si se diseña con Temas, se garantiza: 
+
+* Consistencia: Aseguras que todos tus elementos del menús se vean iguales sin esfuerzo.
+* Eficiencia: Los cambios se aplican a TODOS los elementos aunque estén en diferentes escenas 
+* Jerarquía: Los temas se heredan. Si aplicas un Theme al nodo raíz de tu UI, todos los nodos hijos lo usarán automáticamente a menos que les asignes uno específico (lo que se llama **Theme Override**).
+
+
+También existe la opción de modificar individualmente propiedades con **Theme Override** 
+
+![](https://forum.godotengine.org/uploads/default/original/2X/6/64ad74b93e27111a98c9fdea8d4f698715f1ca19.png)
+
+
+
+## Crear Tema 
+
+
+
+## Editor de Tema 
+
+
+![](https://docs.godotengine.org/en/stable/_images/theme_editor.webp)
+
+
+##  Temas UI, ejemplos 
+ 
+
+Ejemplos de temas ya diseñados: https://www.gameart2d.com/freebies.html
+
+![](https://www.gameart2d.com/uploads/3/0/9/1/30917885/freecandybutton_2.jpg)
+
+
+ 
