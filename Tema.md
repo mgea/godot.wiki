@@ -41,4 +41,23 @@ Ejemplos de temas ya diseñados: https://www.gameart2d.com/freebies.html
 ![](https://www.gameart2d.com/uploads/3/0/9/1/30917885/freecandybutton_2.jpg)
 
 
+### Temas: tipografías 
+
+La tipografías también son recursos en Godot. Se añaden directamente en la carpeta de recursos. Los formatos que admite son: 
+
+* ``.ttf`` (TrueType Font): El estándar más compatible y utilizado.
+* ``.otf`` (OpenType Font): Similar al TTF, pero suele incluir funciones tipográficas avanzadas (ligaduras, glifos alternativos).
+* ``.woff`` y ``.woff2`` (Web Open Font Format): Formatos optimizados para la web que Godot también puede importar perfectamente.
+* ``.res`` / ``.tres`` (FontFile de Godot): Puedes importar una imagen de "Sprite Sheet" con letras y configurar un recurso de tipo FontFile manualmente dentro del motor.
+
+Sitios de donde se pueden descargar fuentes: 
+
+* https://www.dafont.com/es/
+* https://fonts.google.com/
+
+
+
+
+
+
  
