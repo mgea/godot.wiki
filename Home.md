@@ -24,7 +24,7 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 * [[Gestor de Proyectos]]
 * [[Instalación de Godot]]
 
-
+* [[Playground Godot]]
 
 
 ### GDScript - Comportamiento con scripting 
@@ -39,18 +39,13 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 * [[Button]]
 * [[Panel]]
 * [[Texto]]
+* [[Tema]]
 * [[UI]]
-
-
-### Publicación
-
-* [[exportar]]
-* [[Itch.io]]
 
 
 ### Animación cinemática 
 
-* [Animation](https://github.com/mgea/godot/wiki/Animation)
+* [[Animation]]]
 * [[CharacterBody2D]]
 
 
@@ -62,6 +57,15 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 ### Extensiones 
 
 * [[Dialogic (Dialog System)]]
+
+
+
+### Publicación
+
+* [[exportar]]
+* [[Itch.io]]
+* [[JSON]]
+
 
 
 ### Miscelanea 
@@ -81,6 +85,8 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 <br>
 
 ### Recursos
+
+* [[godot.land]]
 
 * Godot Land https://godot.land/
 * Godot Doc  https://docs.godotengine.org/es/4.x/community/tutorials.html
