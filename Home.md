@@ -16,61 +16,71 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 
 
 * [[Qué es Godot]]
-* [Arbol de nodos](https://github.com/mgea/godot/wiki/Arbol-de-nodos)
-* [Assets](https://github.com/mgea/godot/wiki/Assets)
-* [Conceptos básicos](https://github.com/mgea/godot/wiki/Conceptos-b%C3%A1sicos)
-* [Editor](https://github.com/mgea/godot/wiki/Editor)
-* [Escenas](https://github.com/mgea/godot/wiki/Escenas)
-* [Gestor de Proyectos](https://github.com/mgea/godot/wiki/Gestor-de-Proyectos)
+* [[Arbol de nodos]]
+* [[Assets]]
+* [[Conceptos básicos]]
+* [[Editor]]
+* [[Escenas]]
+* [[Gestor de Proyectos]]
 * [[Instalación de Godot]]
-* [Qué es Godot](https://github.com/mgea/godot/wiki/Qu%C3%A9-es-Godot)
+
 
 
 
 ### GDScript - Comportamiento con scripting 
 
-* [GDScript](https://github.com/mgea/godot/wiki/GDScript)
-* [Listas](https://github.com/mgea/godot/wiki/Listas)
-* [Variables](https://github.com/mgea/godot/wiki/Variables)
+* [[GDScript]]
+* [[Listas]]
+* [[Variables]]
 
 ### GUI
 
 
-* [Button](https://github.com/mgea/godot/wiki/Button)
-* [Texto](https://github.com/mgea/godot/wiki/Texto)
-* [UI](https://github.com/mgea/godot/wiki/UI)
+* [[Button]]
+* [[Panel]]
+* [[Texto]]
+* [[UI]]
+
 
 ### Publicación
 
-* [exportar](https://github.com/mgea/godot/wiki/exportar)
-* [Itch.io](https://github.com/mgea/godot/wiki/Itch.io)
+* [[exportar]]
+* [[Itch.io]]
 
 
+### Animación cinemática 
 
 * [Animation](https://github.com/mgea/godot/wiki/Animation)
+* [[CharacterBody2D]]
+
+
+### Multimedia 
+
+* [[Audio]]
+* [[Video]]
+
+### Extensiones 
+
+* [[Dialogic (Dialog System)]]
+
+
+### Miscelanea 
+
+
+
+* [[Godot Notifications]]
+
+* [[Project Setting]]
 
 
 
 
-* [CharacterBody2D](https://github.com/mgea/godot/wiki/CharacterBody2D)
-* [Dialogic (Dialog System)](https://github.com/mgea/godot/wiki/Dialogic-(Dialog-System))
-
-* [Godot Notifications](https://github.com/mgea/godot/wiki/Godot-Notifications)
-
-
-* [Panel](https://github.com/mgea/godot/wiki/Panel)
-
-* [Project Setting](https://github.com/mgea/godot/wiki/Project-Setting)
-
-
-
-* [Video](https://github.com/mgea/godot/wiki/Video)
 
 
 <br>
 <br>
 
-Recursos:
+### Recursos
 
 * Godot Land https://godot.land/
 * Godot Doc  https://docs.godotengine.org/es/4.x/community/tutorials.html
