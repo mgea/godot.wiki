@@ -56,6 +56,12 @@ Sitios de donde se pueden descargar fuentes:
 * https://fonts.google.com/
 
 
+## Referencias
+
+- Godot Land - Godot Themes (video) https://www.youtube.com/watch?v=TRmKCdjh-DE
+- Godot Land - Godo Themes (stylebox, avanzado) https://www.youtube.com/watch?v=0wsdK0jQeic
+- Godot Docs (eng) https://docs.godotengine.org/es/4.x/classes/class_stylebox.html 
+
 
 
 
