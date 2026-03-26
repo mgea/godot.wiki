@@ -86,7 +86,11 @@ func _input(event):
 		print("posición del mouse es: ", event.position)
 ```
 
-Más info en: https://docs.godotengine.org/es/4.x/tutorials/inputs/input_examples.html
+* Más info en: https://docs.godotengine.org/es/4.x/tutorials/inputs/input_examples.html
+* Eventos de ratón: https://docs.godotengine.org/en/stable/tutorials/inputs/inputevent.html
+
+
+
 
 
 ## Recursos 
