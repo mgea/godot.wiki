@@ -15,6 +15,9 @@ La forma habitual de crear el panel de UI es así:
 ![HUD con CanvasLayer](https://github.com/mgea/godot/raw/main/HUD/HUD.png)
 
 
+Ejemplo: Creación de HUD -> https://github.com/mgea/godot/tree/main/HUD
+
+
 
 
 
