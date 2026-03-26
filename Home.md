@@ -37,6 +37,7 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 
 
 * [[Button]]
+* [[Inputs]]
 * [[Panel]]
 * [[Texto]]
 * [[Tema]]
