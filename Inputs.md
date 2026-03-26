@@ -43,11 +43,21 @@ También podemos usar el **Mapa de Inputs Integrado** que es una configuración 
 
 ![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-integradas.png)
 
-Eso es lo que se denomina **Mapa de Inputs** 
+## 2 Comportamiento de la acción
 
-En este ejemplo, lo que tenemos son dos acciones diferentes:
-> ``mover_sprite`` que tiene cuatro teclas asociadas 
+En este caso, cuando se escribe el script, las acciones se pondrán en la función ``process`` que se ejecuta contínuamente, y cuando detecte que se ha pulsado esa combinación, realizará la acción deseada (mediante polling) 
 
+```
+func _process(delta: float) -> void:
+	if Input.is_action_pressed("ui_right"):
+		sprite2d.position.x = sprite2d.position.x +1 
+	if Input.is_action_pressed("ui_left"):
+		sprite2d.position.x = sprite2d.position.x -1 
+	if Input.is_action_pressed("ui_up"):
+		sprite2d.position.y = sprite2d.position.y -1 
+	if Input.is_action_pressed("ui_down"):
+		sprite2d.position.y = sprite2d.position.y +1 
+```
 
 
 
