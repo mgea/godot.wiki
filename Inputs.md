@@ -33,11 +33,15 @@ Esta herramienta está disponible en:
 
 Lo habitual es tener varias teclas asociadas a una "acción" de Input. El resultado quedaría así: 
 
-![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-1.png)
+![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-01.png)
 
 Eso es lo que se denomina **Mapa de Inputs** 
 
-En este ejemplo, lo que tenemos son dos acciones diferentes 
+En este ejemplo, lo que tenemos son dos acciones diferentes:
+> ``mover_sprite`` que tiene cuatro teclas asociadas 
+> ``open_gui`` para abrir/cerrar un cuadro de diálogo con la barra espaciadora 
+
+
 
 
 
