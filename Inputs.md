@@ -63,9 +63,30 @@ func _process(delta: float) -> void:
 
 
 
+## 3 Otras alternativas para eventos de entrada 
 
+El modo que hemos visto se denomina **polling** y consiste en muestrear cada pocos milisegundos que ese evento ha sucedido. Hay otra altenativa mediante un sistema de  **callbacks** (funciones que el motor llama automáticamente cuando algo sucede).
 
+Para ello, habría que usar la función: 
 
+```
+extends Node
+
+func _input(event):
+	print(event.as_text())
+```
+
+Como por ejemplo: 
+
+```
+extends Node
+
+func _input(event):
+	if event is InputEventMouseButton:
+		print("posición del mouse es: ", event.position)
+```
+
+Más info en: https://docs.godotengine.org/es/4.x/tutorials/inputs/input_examples.html
 
 
 ## Recursos 
