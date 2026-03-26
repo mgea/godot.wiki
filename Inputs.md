@@ -39,6 +39,7 @@ Eso es lo que se denomina **Mapa de Inputs**
 
 En este ejemplo, lo que tenemos son dos acciones diferentes:
 > ``mover_sprite`` que tiene cuatro teclas asociadas 
+
 > ``open_gui`` para abrir/cerrar un cuadro de diálogo con la barra espaciadora 
 
 
