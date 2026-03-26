@@ -16,6 +16,9 @@ Contenido en formato Wiki sobre Godot versión 4.X (https://godotengine.org/)
 
 * [[Home]] (indice)
 
+### Conceptos básicos 
+
+
 * [[Qué es Godot]]
 
 
@@ -38,6 +41,7 @@ Contenido en formato Wiki sobre Godot versión 4.X (https://godotengine.org/)
 * [Godot Notifications](https://github.com/mgea/godot/wiki/Godot-Notifications)
 * [Instalación de Godot](https://github.com/mgea/godot/wiki/Instalaci%C3%B3n-de-Godot)
 * [Itch.io](https://github.com/mgea/godot/wiki/Itch.io)
+* [Panel](https://github.com/mgea/godot/wiki/Panel)
 * [Listas](https://github.com/mgea/godot/wiki/Listas)
 * [Project Setting](https://github.com/mgea/godot/wiki/Project-Setting)
 * [Qué es Godot](https://github.com/mgea/godot/wiki/Qu%C3%A9-es-Godot)
