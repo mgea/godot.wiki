@@ -2,7 +2,7 @@
 El **Input** es la forma de manejar los eventos que suceden en los dispositivos de entrada (Mouse, teclado...). Lo que hacemos es decir cosas del estilo:
 > "cuando pulses la tecla "A" el personaje debe moverse a la izquierda"
 
-Como puede haber más de una entrada para mover un personaje (por ejemplo las 4 flechas de movimiento de teclado), podemos agruparlas todas con un nombre y consultar su estado (*polling*) en cualquier momento con un objeto especial llamada **``Input``** https://docs.godotengine.org/es/4.x/classes/class_input.html#class-input 
+POdemos asignar  más de una entrada para la misma acción  (por ejemplo la tecla "A" y "K" sirven para mover el objeto ala izquierdas), podemos agruparlas todas con un nombre y consultar su estado (*polling*) en cualquier momento con un objeto especial llamada **``Input``** https://docs.godotengine.org/es/4.x/classes/class_input.html#class-input 
 
 Pasos. 
 
@@ -31,16 +31,23 @@ Esta herramienta está disponible en:
 > El nombre de las teclas relacionadas con los cursores del teclado son ``Up``, ``Down``, ``Left``y ``Right``
 
 
-Lo habitual es tener varias teclas asociadas a una "acción" de Input. El resultado quedaría así: 
+Lo habitual es tener varias teclas asociadas a una "acción" de Input. Podemos 'personalizar la acción' con todas las entradas que van a tener el mismo efecto. El resultado quedaría así: 
 
-![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-01.png)
+![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-personalizado.png)
+
+> acción ``open_gui`` para abrir/cerrar un cuadro de diálogo con la barra espaciadora 
+
+> acción ``mover_sprite_izda`` para mover personaje con cualquiera de las teclas definidas.
+
+También podemos usar el **Mapa de Inputs Integrado** que es una configuración habitual que se puede usar directamente con nombres que ya existen por defecto. Por ejemplo si la activamos (opción ``mostrar acciones integradas``) veremos todas las que exiten. Por ejemplo para mover hacia la derecha ya está definido como ``ui_left`` 
+
+![mapa inputs](https://github.com/mgea/godot/blob/main/GUI-MoveSprite-Inputs/input-integradas.png)
 
 Eso es lo que se denomina **Mapa de Inputs** 
 
 En este ejemplo, lo que tenemos son dos acciones diferentes:
 > ``mover_sprite`` que tiene cuatro teclas asociadas 
 
-> ``open_gui`` para abrir/cerrar un cuadro de diálogo con la barra espaciadora 
 
 
 
