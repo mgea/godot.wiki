@@ -10,7 +10,9 @@ Si queremos que sea una capa independiente del resto (que se superpone al conten
 * ``void show()`` # Muestra Capa de Canvas
 
 
+La forma habitual de crear el panel de UI es así: 
 
+![HUD con CanvasLayer](https://github.com/mgea/godot/raw/main/HUD/HUD.png)
 
 
 
