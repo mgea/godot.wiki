@@ -45,7 +45,7 @@ También podemos usar el **Mapa de Inputs Integrado** que es una configuración 
 
 ## 2 Comportamiento de la acción
 
-En este caso, cuando se escribe el script, las acciones se pondrán en la función ``process`` que se ejecuta contínuamente, y cuando detecte que se ha pulsado esa combinación, realizará la acción deseada (mediante polling) 
+En este caso, cuando se escribe el script, las acciones se pondrán en la función ``process`` que se ejecuta contínuamente, y cuando detecte que se ha pulsado esa combinación, realizará la acción deseada (mediante **polling**) 
 
 ```
 func _process(delta: float) -> void:
