@@ -15,6 +15,8 @@ Los nodos se pueden clasificar en dos tipos:
 
     * [[Button]]
     * [[CheckButton]]
+    * [[CheckBox]]
+
   * [Labels](https://docs.godotengine.org/en/stable/classes/class_label.html#class-label)
 
   * [LineEdits](https://docs.godotengine.org/en/stable/classes/class_lineedit.html#class-lineedit) and [TextEdits](https://docs.godotengine.org/en/stable/classes/class_textedit.html#class-textedit)
