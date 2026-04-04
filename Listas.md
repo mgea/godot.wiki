@@ -64,6 +64,8 @@ Funciones más habituales:
 https://docs.godotengine.org/es/4.x/classes/class_array.html
 
 
+> Usado en ejemplo https://github.com/mgea/godot/tree/main/gallery
+
 ## Diccionario 
 
 Un diccionario es una lista donde contiene pares de clave:valor 
