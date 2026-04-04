@@ -35,6 +35,10 @@ Propiedades principales:
 
 * Stream: Aquí cargas el archivo de video.
 
+```
+$Video.set_stream(load("video.ogv"))
+```
+
 * Autoplay: El video empieza en cuanto aparece la escena.
 
 * Loop: El video se repite infinitamente.
