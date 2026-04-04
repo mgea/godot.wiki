@@ -57,7 +57,7 @@ Funciones más habituales:
 Ejemplo: 
 
 ```
-$Video.stream_position = 10.5 salta al segundo 10 y medio.
+$Video.stream_position = 10.5 # salta al segundo 10 y medio.
 ```
 
 
