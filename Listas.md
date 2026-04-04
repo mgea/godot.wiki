@@ -33,7 +33,9 @@ Funciones más habituales:
 
 * ``size()`` Devuelve el número de elementos de la lista 
 
-  `` var i = lista.size() ``
+```
+ var i = lista.size() 
+```
 
 * ``has(value)`` devuelve true/false si está el elemento en la lista
 
