@@ -60,6 +60,8 @@ Se pueden añadir capas que definan elementos de cuadros como elementos de colis
 ----
 
 
+Ejemplo en: https://github.com/mgea/godot/tree/main/Player-NPC-Tilemap
+
 Ref: Tutorial Video [TileMaps en Godot 4](https://forum.godotengine.org/t/tilemaps-en-godot-4/69204) 
 
 Recursos-Diseño : https://itch.io/game-assets/free/tag-tilemap
