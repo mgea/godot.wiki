@@ -47,7 +47,10 @@ Hola, bienvenidos a la Wiki de cómo usar Godot engine realizada por [@mgea](htt
 ### Animación cinemática 
 
 * [[Animation]]]
-* [[CharacterBody2D]]
+* Player - [[CharacterBody2D]]
+
+* NPC - [[RigidBody]]
+* Mundos y niveles - [[Tilemap]] 
 
 
 ### Multimedia 
