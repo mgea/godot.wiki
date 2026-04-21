@@ -7,7 +7,7 @@ Dialogic 2 es un **plugin de Godot para crear Sistemas de diálogo**.
 
 
 
-## 1 Instalación 
+## Instalación 
 
 Se instala el fichero ZIP como un **plugin**, para ello: 
 La ubicación del fichero de Dialogic que hay que descargar se encuentra en: https://github.com/dialogic-godot/dialogic/releases 
@@ -17,19 +17,23 @@ La ubicación del fichero de Dialogic que hay que descargar se encuentra en: htt
 Video paso a paso: https://www.youtube.com/watch?v=7PuPU0Mrl_g
 
 
-## 2 Dialogos  
+## Diálogos  (timeline)
 
-Los diálogos son secuencias de narración donde podemos incrustar en nuestro juego. El editor es el siguiente:
+Los diálogos son secuencias de narración donde podemos incrustar en nuestro juego. Se pueden incluir con el editor visual o con editor de texto (https://docs.dialogic.pro/getting-started.html) 
+Esta es la ventana principal.
 
 ![](https://docs.dialogic.pro/media/timeline_editor.png)
-
-Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
 
 TIPS: 
 
 * **Comenzar diálogo**
-  Para comenzar un diálogo (que se llame por ejemplo "dialogo1.dtl"), hay que usar la función: ``Dialogic.start("dialogo1")``
+  Para comenzar un diálogo (que se llame por ejemplo "dialogo1.dtl"), hay que usar la función: 
+
+  ```
+   Dialogic.start("dialogo1")
+  ```
+
   > No se puede poner ni extensión ni path para acceder al fichero 
 
 
@@ -52,26 +56,32 @@ func _on_dialogic_signal(argument:String):
 
 
 
-## 3 Character 
+## Character 
 
 Son los personajes que hablan. Tienen un nombre, un color, pueden tener diferentes expresiones (y cada una de ellas puede tener asociada una imagen) 
 
 ![](https://docs.dialogic.pro/media/character_editor.png)
 
-Las imágenes (**Portraits**) lo más sencillo es cargarlas desde una carpeta. Idealmente lo mejor es **tener todas las imágenes de un personaje en una carpeta **para que se pueda subir más fácilmente y asignarlas a diferentes expresiones. 
+Las imágenes (**Portraits**) del personaje, idealmente lo mejor es **tener todas las imágenes de un personaje en una carpeta** para que se pueda subir más fácilmente y asignarlas a diferentes expresiones. 
  
 Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
-## 4 Variables 
 
 
-Se pueden crear variables dentro del diálogo (para tomar decisiones, o recordar datos como nombres) dell siguietne modo: 
 
+
+## Variables 
+
+
+Se pueden crear variables dentro del diálogo (para tomar decisiones, o recordar datos como nombres) del siguietne modo: 
+
+```gdscript
 set {variable_name} = 20
+```
 
 Se pueden usar desde fuera (script) con ``Dialogic.VAR``
 
-```
+```gdscript
 Dialogic.VAR.my_variable = 20
 print(Dialogic.VAR.Group.other_variable)
 ````
@@ -81,7 +91,19 @@ Info: https://docs.dialogic.pro/variables.html
 
 
 
-## 5 Estilo/Layout 
+## Eventos (diálogo) 
+
+Los eventos más importantes son: 
+
+- ``Character`` lo que hace es incluir ("join") un personaje a la escena. La descripción puede ser del situiente tipo: 
+
+- `Text`` añadir narración 
+
+- ``Choices``
+
+
+
+## Estilo/Layout 
 
 Se refiere a la caja contenedora del diálogo. Por defecto es simplemente una línea sin imágenes. 
  
