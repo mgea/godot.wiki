@@ -23,7 +23,7 @@ func _ready():
 
 También podemos hacer referencia a contenido de esos nodos (hijos) usando el nombre del nodo con un **$** delante. Por ejemplo, para establecer la posición del Sprite2D, se podría hacer así (desde un script asociado a Node2D):
 
-```
+```gdscript
 func _ready():
     $Sprite2D.position.x = 100
     $Sprite2D.position.y = 50
