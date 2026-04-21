@@ -72,6 +72,11 @@ Información de cómo usar: https://docs.dialogic.pro/getting-started.html
 
 ## Variables 
 
+Hay un panel específico para gestionar variables en Dialogic
+
+![alt](https://github.com/mgea/godot/raw/main/Dialogic_example/Dialogic_var.png)
+
+
 
 Se pueden crear variables dentro del diálogo (para tomar decisiones, o recordar datos como nombres) del siguietne modo: 
 
