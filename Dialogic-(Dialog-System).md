@@ -96,16 +96,25 @@ Info: https://docs.dialogic.pro/variables.html
 
 
 
-## Eventos (diálogo) 
+## Eventos   
+
+Los eventos son los  elementos con los que se construye el diálogo
 
 Los eventos más importantes son: 
 
-- ``Character`` lo que hace es incluir ("join") un personaje a la escena. La descripción puede ser del situiente tipo: 
+![alt](https://camo.githubusercontent.com/375051483e0e485cd2d9be816a1a503af94f46da87f39f2bc8aea3760a73c862/68747470733a2f2f646f63732e6469616c6f6769632e70726f2f6d656469612f696e74726f64756374696f6e2f6576656e74732e706e67)
 
-- `Text`` añadir narración 
 
-- ``Choices``
 
+- ``Character`` lo que hace es hacer que aparezca ("join") un personaje (imagen) a la escena. La imagen por defecto aparece en tamaño medio detrás de la zona de diálogo
+ 
+- ``Text`` añadir narración (texto)
+
+- ``Choices`` se pueden crear alternativas en el diálogo (elecciones). Se puede escribir dentro de cada elección o pegar un salto con ``jump`` a una ``label``
+
+- ``Signal`` para emitir una señal que se puede "manejar" desde algún script de Godot 
+
+- ``input_text`` para que el jugador pueda introducir contenido (un valor que puede ser su nombre, etc.)
 
 
 ## Estilo/Layout 
