@@ -9,6 +9,8 @@ Por ejemplo, en este árbol:
 Podemos acceder/recuperar la información de sus nodos individuales: 
 
 
+## Get Nodes 
+
 ```gdscript 
 var img
 var cam
@@ -28,6 +30,24 @@ func _ready():
 
 ```  
 
+## UniqueName
+
+Por ejemplo, si no es un nodo hijo (está en otra parte del árbol de nodos), queremos acceder a ``redButton`` desde Script en ``Control``:
+
+![alt](https://docs.godotengine.org/en/latest/_images/percent.webp)
+
+
+Si no son nodos "hijos" podemos hacer uso de la propiedad ``%UniqueName`` (Nombres Únicos). Hay que PREVIAMENTE seleccionar el nodo y con el mebú de botón derecho poner activo: ``%Acceso como nombre único`` 
+
+Y se puede acceder desde cualquiera de estos dos formas:
+
+```gdscript
+get_node("%RedButton").text = "Hello"
+%RedButton.text = "Hello" # Shorter syntax
+```
+
+
+Más info: https://docs.godotengine.org/en/latest/tutorials/scripting/scene_unique_nodes.html
 
 
 
