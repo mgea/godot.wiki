@@ -27,6 +27,7 @@ func _ready():
 
 ```
 
+Otra opción es crear una señal en nodo hijo a una función del padre.
 
 
 ## Get Nodes 
