@@ -9,6 +9,26 @@ Por ejemplo, en este árbol:
 Podemos acceder/recuperar la información de sus nodos individuales: 
 
 
+## Acceder a Nodos padres 
+
+Puede ser útil si se almacena un contador, variable, etc. 
+
+```
+
+# Padre.gd 
+extend Node2D
+var speed=100
+
+# Clild.gd 
+extend Sprite2D
+
+func _ready():
+   var y = get_parent().speed
+
+```
+
+
+
 ## Get Nodes 
 
 ```gdscript 
