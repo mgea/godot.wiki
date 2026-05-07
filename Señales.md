@@ -89,6 +89,12 @@ func _process(delta: float) -> void:
 
 ```
 
+
+EJEMPLOS: 
+
+* [Dialog Open](https://github.com/mgea/godot/tree/main/Dialogic_open) Movemos personaje y abrimos diálogo al estar junto a un objeto. Hace uso de señales personalizable para abrir diferentes diálogos a partir de un objeto genérico ``dialogable`` cada instancia es un objeto con personaje y diálogo distinto.  
+
+
 (ref: https://docs.godotengine.org/es/stable/getting_started/introduction/key_concepts_overview.html)
 
 (ref. https://docs.godotengine.org/es/stable/getting_started/step_by_step/nodes_and_scenes.html)
