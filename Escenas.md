@@ -9,7 +9,7 @@ https://docs.godotengine.org/es/4.x/getting_started/step_by_step/nodes_and_scene
 
 Usar la función: 
 
-``get_tree.change_scene_to_file(res://)``
+``get_tree().change_scene_to_file(res://)``
 
 
 
@@ -27,7 +27,7 @@ Una forma más sencilla es que sea un String que es el nombre completo de la esc
 
 El nombre de la escena se debe poner su ubicación (hay que copiar la ruta ), las rutas se escriben así: 
 
- 
+
 ``res://Bansky_robot.tscn``
 
 La señal que dispare el cambio de una escena a otra se puede asociar a un [[button]] con una señal, por ejemplo ``[>pressed``
