@@ -1,3 +1,8 @@
+### Contenido
+
+* `Text` : El texto que muestra el botón.
+* `Icon` : La imagen (textura) que acompaña al texto.
+
 
 Botón de interacción que contiene texto e icono. Su apariencia se define mediante [[Themes]]
 
@@ -49,6 +54,38 @@ Se puede re-definir todas las propiedades de apariencia del botón, tales como:
 
 Esos ajustes del tema se pueden guardar (con extensión ``.tres``) y aplicar a otros elementos 
   
+
+
+
+### ToggleButton
+
+Para crear un botón con dos estados (Toggle Button) se puede hacer directamnete con la propiedad ``Toggle Mode``
+
+1) Ir Inspector > sección BaseButton > Activar la casilla `Toggle Mode`
+
+![modo](https://github.com/mgea/godot/blob/main/sonido/toggle_mode.png)
+
+2) Bebemos conectar la señal `toggled(...)` para controlar el estado del botón
+
+![señal](https://github.com/mgea/godot/blob/main/sonido/toggle_signal.png)
+
+```
+extends Button
+
+# Precarga las dos imágenes que vas a usar
+var icono_on = preload("res://icon_on.png")
+var icono_off = preload("res://icon_off.png")
+
+
+func _on_boton_audio_estado_toggled(toggled_on: bool) -> void:
+	if toggled_on:
+		$Boton_audio_estado.icon = icono_on  # Cambia al icono de "activado"
+		$audio.play().  # reproduce musica
+	else:
+		$Boton_audio_estado.icon = icono_off # Vuelve al icono original
+		$audio.stop() # para musica
+
+```
 
 
 Ref:

@@ -31,11 +31,13 @@ for i in lista.size():
 
 Funciones más habituales: 
 
-* size() Devuelve el número de elementos de la lista 
+* ``size()`` Devuelve el número de elementos de la lista 
 
-  `` var i = lista.size() ``
+```
+ var i = lista.size() 
+```
 
-* has(value) devuelve true/false si está el elemento en la lista
+* ``has(value)`` devuelve true/false si está el elemento en la lista
 
 ``` 
    var v = lista.has("dos")
@@ -43,9 +45,26 @@ Funciones más habituales:
 ```
 
 
+* ``append(value)`` añade un nuevo elemento 
+
+* ``erase(value)`` borrar un elemento existente
+
+
+
+``` 
+   var v lista = ["uno", "dos", "tres"]
+   v.append("cuatro") 
+   v.erase("uno")
+  
+```
+
+
+
 
 https://docs.godotengine.org/es/4.x/classes/class_array.html
 
+
+> Usado en ejemplo https://github.com/mgea/godot/tree/main/gallery
 
 ## Diccionario 
 

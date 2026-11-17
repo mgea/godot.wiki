@@ -32,6 +32,74 @@ Icon
 A [texture](https://docs.godotengine.org/en/stable/classes/class_texture2d.html#class-texture2d) resource, which is normally used to display an icon (on a [Button](https://docs.godotengine.org/en/stable/classes/class_button.html#class-button), for example).
 
 
+## Métodos para manipular una etiqueta: 
+
+
+El texto a mostrar en la pantalla.
+
+```
+void set_text(value: String)
+
+String get_text()
+
+```
+
+
+Ejemplos: 
+
+```
+extends Label
+
+var etiqueta="Hola Mundo"
+var x
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	text = etiqueta
+
+func _process(delta: float) -> void:
+	x = get_text() 
+	print (x)
+
+```
+
+Si se quiere usar un texto largo con salto de líneas, se puede insertar el carácter especial **/n** o bien se usan las triples comillas: 
+
+```
+$Label.text = """Esta es la primera línea.
+Esta es la segunda linea
+Y esta es la tercera."""
+```
+
+
+
+
+
+## RichTextLabel
+
+Permite crear texto enriquecido con elementos como **BBCode** (abreviatura de Bulletin Board Code) es un lenguaje de marcado ligero que utiliza etiquetas encerradas en corchetes [ ] para dar formato al texto, y se usa en foros antiguos, Discord o incluso Steam. 
+Se debe tener activado el BBCode Enabled = true
+
+Algunos códigos interesantes son: 
+
+```
+[b]Este texto es negrita[/b]
+
+[i]Este es cursiva[/i]
+
+[color=red]¡Peligro![/color]
+
+[wave] El texto hace una ola [/wave]
+
+```
+[wave]: El texto sube y baja.
+
+[shake]: El texto vibra (ideal para diálogos de personajes nerviosos).
+
+[tornado]: Las letras giran en círculos.
+
+[rainbow]: El texto cambia de color constantemente.
+
+https://docs.godotengine.org/es/3.x/tutorials/ui/bbcode_in_richtextlabel.html
 
 ## Tipos de Fuentes 
 
